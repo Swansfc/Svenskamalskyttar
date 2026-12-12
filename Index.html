@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Svenska Målskyttar</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fa;--ink:#0a2240;--soft:#52647d;--line:#d5deea;--blue:#005293;--yellow:#fecc02;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#081a30;--ink:#eef4fb;--soft:#9fb2cb;--line:#1d3656}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.45 Barlow,system-ui,sans-serif}
+header{background:var(--blue);color:#fff;border-bottom:8px solid var(--yellow);padding:32px 16px 20px}
+.wrap{max-width:640px;margin:0 auto}
+h1{font:800 clamp(44px,13vw,76px)/.92 "Barlow Condensed",sans-serif}
+header p{margin-top:8px}
+nav{display:flex;gap:8px;padding:16px 0}
+button{font:600 16px Barlow,sans-serif;background:none;color:var(--ink);border:2px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer}
+button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#0a2240}
+main{padding:0 16px 40px}
+h2{font:700 22px "Barlow Condensed",sans-serif;margin:20px 0 4px;color:var(--soft)}
+ol{list-style:none;padding:0}
+li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.n{font:800 34px "Barlow Condensed",sans-serif;min-width:52px;text-align:right}
+.name{font:700 24px/1.1 "Barlow Condensed",sans-serif}
+small{display:block;color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Svenska Målskyttar</h1>
+  <p id="updated">Svenska fotbollsspelares mål utomlands</p>
+</div></header>
+<main class="wrap">
+  <nav>
+    <button id="latest" aria-pressed="true">Senaste målen</button>
+    <button id="table" aria-pressed="false">Skytteligan</button>
+  </nav>
+  <div id="out" aria-live="polite">Hämtar mål…</div>
+</main>
+<script>
+let goals = null, view = "latest";
+const out = document.getElementById("out");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const day = d => new Date(d).toLocaleDateString("sv-SE", {weekday:"long", day:"numeric", month:"long", timeZone:"Europe/Stockholm"});
+
+function row(big, name, info) {
+  return `<li><span class="n">${esc(big)}</span><div><span class="name">${esc(name)}</span>${info.map(t => `<small>${esc(t)}</small>`).join("")}</div></li>`;
+}
+
+function render() {
+  if (!goals) return;
+  if (!goals.length) { out.textContent = "Inga mål insamlade än. De dyker upp här efter nästa svenska mål."; return; }
+  if (view === "latest") {
+    let html = "", last = "";
+    const sorted = [...goals].sort((a, b) => b.date.localeCompare(a.date) || (b.minute || 0) - (a.minute || 0));
+    for (const g of sorted.slice(0, 60)) {
+      const d = day(g.date);
+      if (d !== last) { html += `${last ? "</ol>" : ""}<h2>${esc(d)}</h2><ol>`; last = d; }
+      html += row(g.minute ? g.minute + "’" : "⚽", g.player, [`${g.home} – ${g.away}`, g.league]);
+    }
+    out.innerHTML = html + "</ol>";
+  } else {
+    const t = {};
+    for (const g of goals) {
+      t[g.playerId] ??= {name: g.player, team: g.team, n: 0};
+      t[g.playerId].n++;
+    }
+    const list = Object.values(t).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name, "sv"));
+    out.innerHTML = "<ol>" + list.map(p => row(p.n, p.name, [p.team || ""])).join("") + "</ol>";
+  }
+}
+
+async function load() {
+  try {
+    const r = await fetch("goals.json?t=" + Date.now());
+    if (!r.ok) throw new Error(r.status);
+    goals = await r.json();
+    render();
+  } catch (e) {
+    if (!goals) out.textContent = "Kunde inte läsa goals.json. Kontrollera att filen ligger i samma mapp som sidan och att den öppnas via webben.";
+  }
+}
+
+for (const id of ["latest", "table"]) {
+  document.getElementById(id).onclick = () => {
+    view = id;
+    for (const b of document.querySelectorAll("nav button")) b.setAttribute("aria-pressed", b.id === id);
+    render();
+  };
+}
+load();
+setInterval(load, 120000);
+</script>
+</body>
+</html>
