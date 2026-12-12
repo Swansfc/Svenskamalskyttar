@@ -1,0 +1,35 @@
+name: Uppdatera målskyttar
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [daglig, live]
+        default: daglig
+  schedule:
+    - cron: "3-59/5 * * * *"
+    - cron: "41 4 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: goals
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python goals.py
+        env:
+          MODE: ${{ inputs.mode || (github.event.schedule == '41 4 * * *' && 'daglig' || 'live') }}
+      - run: |
+          git config user.name "matchbot"
+          git config user.email "matchbot@users.noreply.github.com"
+          git add state.json goals.json
+          git diff --staged --quiet && exit 0
+          git commit -m "Uppdatera målskyttar"
+          git pull --rebase
+          git push
