@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "matchId": "5836996",
+  "playerId": "1183360",
+  "player": "Yousef Salech",
+  "minute": 90,
+  "date": "2026-12-12T15:00:00.000Z",
+  "home": "Cardiff",
+  "away": "Southampton",
+  "league": "Championship",
+  "team": "Cardiff City"
+ },
+ {
+  "matchId": "6112420",
+  "playerId": "1168311",
+  "player": "Yasin Ayari",
+  "minute": 54,
+  "date": "2026-12-10T20:00:00.000Z",
+  "home": "Brighton",
+  "away": "Monaco",
+  "league": "Conference League",
+  "team": "Brighton & Hove Albion"
+ }
+]
