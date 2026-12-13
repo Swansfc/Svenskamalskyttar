@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Svenska målskyttar. Lägg i samma mapp som update_matches.py och players.json.
-MODE=daglig : uppdaterar spelarnas klubbar och klubbarnas matcher (state.json)
-MODE=live   : läser mål från matcher som startat (goals.json)
+MODE=daglig : klubbar, matcher och säsongsstatistik (state.json)
+MODE=live   : mål, resultat och xG från matcher som startat (goals.json)
 """
 import json, os, time
 from datetime import datetime, timedelta, timezone
@@ -10,6 +10,11 @@ from pathlib import Path
 from update_matches import get, next_data, player_data, team_fixtures
 
 HERE = Path(__file__).parent
+COUNTRIES = dict(ENG="England", SCO="Skottland", ITA="Italien", ESP="Spanien", GER="Tyskland",
+    FRA="Frankrike", NED="Nederländerna", BEL="Belgien", AUT="Österrike", SUI="Schweiz",
+    DEN="Danmark", NOR="Norge", FIN="Finland", ISL="Island", POL="Polen", CZE="Tjeckien",
+    SVK="Slovakien", GRE="Grekland", CYP="Cypern", TUR="Turkiet", POR="Portugal", USA="USA",
+    CAN="Kanada", AUS="Australien", KSA="Saudiarabien", SWE="Sverige", INT="Europa/internationellt")
 
 
 def load(name, default):
@@ -25,12 +30,50 @@ def when(s):
     return datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
+def items(node):
+    """Går igenom alla objekt i en nästlad struktur."""
+    if isinstance(node, dict):
+        yield node
+        node = list(node.values())
+    if isinstance(node, list):
+        for v in node:
+            yield from items(v)
+
+
+def stat(node, *names):
+    for d in items(node):
+        labels = {str(d.get(k, "")).lower() for k in ("localizedTitleId", "title", "key")}
+        if labels & set(names):
+            v = d.get("value", d.get("statValue"))
+            if v is None and isinstance(d.get("stat"), dict):
+                v = d["stat"].get("value")
+            if v is not None:
+                return v
+    return None
+
+
+XG = ("expected_goals", "expected goals (xg)", "förväntade mål (xg)", "xg")
+
+
+def season_stats(data):
+    main = data.get("mainLeague") or {}
+    first = data.get("firstSeasonStats") or {}
+    s = {"league": main.get("leagueName"), "season": main.get("season"),
+         "matches": stat(main, "matches_uppercase", "matches", "matcher"),
+         "goals": stat(main, "goals", "mål"),
+         "xg": stat(main, *XG) or stat(first, *XG)}
+    if None in (s["matches"], s["goals"], s["xg"]):
+        print(f'  VARNING: statistik saknas för {data.get("name")}: {s}')
+    return s
+
+
 def daily(players, state, now):
     for p in players:
         d = player_data(p["id"])
         team = (d or {}).get("primaryTeam") or {}
         if team.get("teamId"):
             state["players"][p["id"]] = {"team": team.get("teamName"), "teamId": team["teamId"]}
+            state["stats"][p["id"]] = season_stats(d)
         else:
             print(f'VARNING: ingen klubb för {p["name"]}, behåller tidigare uppgift')
         time.sleep(1)
@@ -53,6 +96,14 @@ def daily(players, state, now):
 
 def live(players, state, goals, now):
     names = {p["id"]: p["name"] for p in players}
+    # Mål som sparats utan resultat (äldre versionen) läses om
+    for g in goals:
+        if "score" not in g:
+            m = state["matches"].setdefault(g["matchId"], {
+                "url": f'/match/{g["matchId"]}', "kickoff": g["date"], "home": g["home"],
+                "away": g["away"], "league": g["league"]})
+            m["done"] = False
+    scorers = set()
     for mid, m in state["matches"].items():
         if m["done"] or when(m["kickoff"]) > now:
             continue
@@ -62,10 +113,13 @@ def live(players, state, goals, now):
                 print(f"VARNING: fel match på sidan för {mid}")
                 continue
             events = page["content"]["matchFacts"]["events"]["events"]
-            finished = bool(page["header"]["status"].get("finished"))
+            status = page["header"]["status"]
+            finished = bool(status.get("finished"))
         except Exception as e:
             print(f'VARNING: kunde inte läsa {m["home"]} - {m["away"]}: {e!r}')
             continue
+        code = page["general"].get("countryCode")
+        stats = (page["content"].get("playerStats") or {})
         found = []
         for e in events:
             pid = str((e.get("player") or {}).get("id") or e.get("playerId"))
@@ -73,19 +127,29 @@ def live(players, state, goals, now):
                     or e.get("ownGoal") or e.get("isPenaltyShootoutEvent")):
                 continue
             found.append({"matchId": mid, "playerId": pid, "player": names[pid],
-                          "minute": e.get("time"), "date": m["kickoff"], "home": m["home"],
-                          "away": m["away"], "league": m["league"],
+                          "minute": e.get("time"), "added": e.get("overloadTime"),
+                          "date": m["kickoff"], "home": m["home"], "away": m["away"],
+                          "score": str(status.get("scoreStr") or "").replace(" - ", "–"),
+                          "xg": stat(stats.get(pid), *XG), "league": m["league"],
+                          "country": COUNTRIES.get(code, code),
                           "team": state["players"].get(pid, {}).get("team")})
+            if finished:
+                scorers.add(pid)
         # Ersätt matchens mål, så att bortdömda mål (VAR) försvinner
         goals[:] = [g for g in goals if g["matchId"] != mid] + found
         m["done"] = finished
         time.sleep(0.7)
+    for pid in scorers:
+        d = player_data(pid)
+        if d:
+            state["stats"][pid] = season_stats(d)
     goals.sort(key=lambda g: (g["date"], g["minute"] or 0), reverse=True)
 
 
 def main():
     players = load("players.json", [])
     state = load("state.json", {"players": {}, "matches": {}})
+    state.setdefault("stats", {})
     goals = load("goals.json", [])
     now = datetime.now(timezone.utc)
     if os.environ.get("MODE") == "daglig":
