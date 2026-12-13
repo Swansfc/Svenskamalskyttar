@@ -15,21 +15,26 @@ header{background:var(--blue);color:#fff;border-bottom:8px solid var(--yellow);p
 h1{font:800 clamp(44px,13vw,76px)/.92 "Barlow Condensed",sans-serif}
 header p{margin-top:8px}
 nav{display:flex;gap:8px;padding:16px 0}
-button{font:600 16px Barlow,sans-serif;background:none;color:var(--ink);border:2px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer}
-button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#0a2240}
+nav button{font:600 16px Barlow,sans-serif;background:none;color:var(--ink);border:2px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer}
+nav button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#0a2240}
 main{padding:0 16px 40px}
 h2{font:700 22px "Barlow Condensed",sans-serif;margin:20px 0 4px;color:var(--soft)}
-ol{list-style:none;padding:0}
-li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
-.n{font:800 34px "Barlow Condensed",sans-serif;min-width:52px;text-align:right}
-.name{font:700 24px/1.1 "Barlow Condensed",sans-serif}
+ul{list-style:none;padding:0}
+li{border-bottom:1px solid var(--line)}
+.card{display:block;width:100%;text-align:left;background:none;border:0;color:inherit;font:inherit;padding:12px 0;cursor:pointer}
+.name{display:block;font:700 26px/1.1 "Barlow Condensed",sans-serif}
+.card span{display:block}
 small{display:block;color:var(--soft);font-size:14px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:4px 0 8px}
+dt{color:var(--soft);font-size:14px}
+dd{font:800 32px "Barlow Condensed",sans-serif}
+.more{padding-bottom:12px}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <h1>Svenska Målskyttar</h1>
-  <p id="updated">Svenska fotbollsspelares mål utomlands</p>
+  <p>Svenska fotbollsspelares mål utomlands</p>
 </div></header>
 <main class="wrap">
   <nav>
@@ -39,52 +44,81 @@ small{display:block;color:var(--soft);font-size:14px}
   <div id="out" aria-live="polite">Hämtar mål…</div>
 </main>
 <script>
-let goals = null, view = "latest";
+let goals = null, stats = {}, view = "latest", open = null;
 const out = document.getElementById("out");
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const day = d => new Date(d).toLocaleDateString("sv-SE", {weekday:"long", day:"numeric", month:"long", timeZone:"Europe/Stockholm"});
+const num = v => v == null || v === "" || isNaN(v) ? "–" : Number(v).toFixed(2).replace(".", ",");
+const list = a => a.length > 1 ? a.slice(0, -1).join(", ") + " och " + a.at(-1) : a[0];
+const minute = g => g.minute ? g.minute + (g.added ? "+" + g.added : "") + "’" : "?";
 
-function row(big, name, info) {
-  return `<li><span class="n">${esc(big)}</span><div><span class="name">${esc(name)}</span>${info.map(t => `<small>${esc(t)}</small>`).join("")}</div></li>`;
+function season(id) {
+  const s = stats[id];
+  if (!s) return `<div class="more"><small>Ingen säsongsstatistik ännu.</small></div>`;
+  return `<div class="more"><small>${esc([s.league, s.season].filter(Boolean).join(" "))} (endast ligan)</small>
+    <dl><div><dt>Matcher</dt><dd>${esc(s.matches ?? "–")}</dd></div><div><dt>Mål</dt><dd>${esc(s.goals ?? "–")}</dd></div><div><dt>xG</dt><dd>${num(s.xg)}</dd></div></dl></div>`;
+}
+
+function row(key, id, name, lines) {
+  const isOpen = open === key;
+  return `<li><button class="card" data-key="${esc(key)}" aria-expanded="${isOpen}"><span class="name">${esc(name)}</span>${lines}</button>${isOpen ? season(id) : ""}</li>`;
 }
 
 function render() {
   if (!goals) return;
-  if (!goals.length) { out.textContent = "Inga mål insamlade än. De dyker upp här efter nästa svenska mål."; return; }
+  if (!goals.length) { out.textContent = "Inga mål insamlade än."; return; }
   if (view === "latest") {
+    const matches = {};
+    for (const g of goals) (matches[g.matchId + "-" + g.playerId] ??= []).push(g);
+    const sorted = Object.entries(matches).sort((a, b) => b[1][0].date.localeCompare(a[1][0].date));
     let html = "", last = "";
-    const sorted = [...goals].sort((a, b) => b.date.localeCompare(a.date) || (b.minute || 0) - (a.minute || 0));
-    for (const g of sorted.slice(0, 60)) {
-      const d = day(g.date);
-      if (d !== last) { html += `${last ? "</ol>" : ""}<h2>${esc(d)}</h2><ol>`; last = d; }
-      html += row(g.minute ? g.minute + "’" : "⚽", g.player, [`${g.home} – ${g.away}`, g.league]);
+    for (const [key, gs] of sorted.slice(0, 60)) {
+      gs.sort((a, b) => (a.minute || 0) - (b.minute || 0) || (a.added || 0) - (b.added || 0));
+      const g = gs[0], d = day(g.date);
+      if (d !== last) { html += `${last ? "</ul>" : ""}<h2>${esc(d)}</h2><ul>`; last = d; }
+      html += row(key, g.playerId, g.player,
+        `<span>${gs.length} mål (${esc(list(gs.map(minute)))})</span>
+         <small>xG ${num(g.xg)}</small>
+         <small>${esc(g.home)} – ${esc(g.away)} ${esc(g.score)}</small>
+         <small>${esc(g.league)}${g.country ? " (" + esc(g.country) + ")" : ""}</small>`);
     }
-    out.innerHTML = html + "</ol>";
+    out.innerHTML = html + "</ul>";
   } else {
     const t = {};
     for (const g of goals) {
-      t[g.playerId] ??= {name: g.player, team: g.team, n: 0};
+      t[g.playerId] ??= {id: g.playerId, name: g.player, team: g.team, n: 0};
       t[g.playerId].n++;
     }
-    const list = Object.values(t).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name, "sv"));
-    out.innerHTML = "<ol>" + list.map(p => row(p.n, p.name, [p.team || ""])).join("") + "</ol>";
+    const players = Object.values(t).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name, "sv"));
+    out.innerHTML = "<ul>" + players.map(p => row(p.id, p.id, p.name, `<span>${p.n} mål</span><small>${esc(p.team)}</small>`)).join("") + "</ul>";
   }
+}
+
+async function json(file) {
+  const r = await fetch(file + "?t=" + Date.now());
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
 }
 
 async function load() {
   try {
-    const r = await fetch("goals.json?t=" + Date.now());
-    if (!r.ok) throw new Error(r.status);
-    goals = await r.json();
+    goals = await json("goals.json");
+    stats = (await json("state.json").catch(() => ({}))).stats || stats;
     render();
   } catch (e) {
-    if (!goals) out.textContent = "Kunde inte läsa goals.json. Kontrollera att filen ligger i samma mapp som sidan och att den öppnas via webben.";
+    if (!goals) out.textContent = "Kunde inte läsa goals.json.";
   }
 }
 
+out.onclick = e => {
+  const card = e.target.closest(".card");
+  if (!card) return;
+  open = open === card.dataset.key ? null : card.dataset.key;
+  render();
+};
 for (const id of ["latest", "table"]) {
   document.getElementById(id).onclick = () => {
-    view = id;
+    view = id; open = null;
     for (const b of document.querySelectorAll("nav button")) b.setAttribute("aria-pressed", b.id === id);
     render();
   };
