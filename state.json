@@ -239,7 +239,7 @@
    "league": "Championship"
   },
   "5811831": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-13T18:15:00.000Z",
    "url": "/matches/gent-vs-sttruiden/3axza7#5811831",
    "home": "Gent",
@@ -247,7 +247,7 @@
    "league": "First Division A"
   },
   "5811833": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-13T17:30:00.000Z",
    "url": "/matches/union-stgilloise-vs-kv-mechelen/25y97m#5811833",
    "home": "KV Mechelen",
@@ -263,7 +263,7 @@
    "league": "EFL Cup"
   },
   "5811832": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-12T15:00:00.000Z",
    "url": "/matches/lommel-vs-kortrijk/1xg6jc#5811832",
    "home": "Kortrijk",
@@ -271,7 +271,7 @@
    "league": "First Division A"
   },
   "1000015532": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-12T19:00:00.000Z",
    "url": "/matches/francs-borains-vs-patro-eisden/vpglgwx#1000015532",
    "home": "Francs Borains",
@@ -279,7 +279,7 @@
    "league": "First Division B"
   },
   "5811827": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-13T12:30:00.000Z",
    "url": "/matches/anderlecht-vs-sporting-charleroi/2v8co5#5811827",
    "home": "Anderlecht",
@@ -293,6 +293,14 @@
    "home": "Liverpool",
    "away": "Bournemouth",
    "league": "EFL Cup"
+  },
+  "6112420": {
+   "url": "/match/6112420",
+   "kickoff": "2026-12-10T20:00:00.000Z",
+   "home": "Brighton",
+   "away": "Monaco",
+   "league": "Conference League",
+   "done": true
   }
  },
  "stats": {
@@ -441,7 +449,7 @@
    "season": "2026/2027",
    "matches": 14,
    "goals": 3,
-   "xg": "2.78"
+   "xg": "2.82"
   },
   "1355206": {
    "league": "First Division A",

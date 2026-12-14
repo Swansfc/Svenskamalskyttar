@@ -1,13 +1,32 @@
 [
  {
+  "matchId": "5811833",
+  "playerId": "1338361",
+  "player": "Besfort Zeneli",
+  "minute": 32,
+  "added": null,
+  "date": "2026-12-13T17:30:00.000Z",
+  "home": "KV Mechelen",
+  "away": "Union St.Gilloise",
+  "score": "0–4",
+  "xg": 0.14,
+  "league": "First Division A",
+  "country": "Belgien",
+  "team": "Union St.Gilloise"
+ },
+ {
   "matchId": "5836996",
   "playerId": "1183360",
   "player": "Yousef Salech",
   "minute": 90,
+  "added": 1,
   "date": "2026-12-12T15:00:00.000Z",
   "home": "Cardiff",
   "away": "Southampton",
+  "score": "4–1",
+  "xg": 1.71,
   "league": "Championship",
+  "country": "England",
   "team": "Cardiff City"
  },
  {
@@ -15,10 +34,14 @@
   "playerId": "1168311",
   "player": "Yasin Ayari",
   "minute": 54,
+  "added": null,
   "date": "2026-12-10T20:00:00.000Z",
   "home": "Brighton",
   "away": "Monaco",
+  "score": "2–2",
+  "xg": 0.15,
   "league": "Conference League",
+  "country": "INT-2",
   "team": "Brighton & Hove Albion"
  }
 ]
