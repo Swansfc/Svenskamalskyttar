@@ -14,6 +14,7 @@ header{background:var(--blue);color:#fff;border-bottom:8px solid var(--yellow);p
 .wrap{max-width:640px;margin:0 auto}
 h1{font:800 clamp(44px,13vw,76px)/.92 "Barlow Condensed",sans-serif}
 header p{margin-top:8px}
+nav[hidden]{display:none}
 nav{display:flex;gap:8px;padding:16px 0}
 nav button{font:600 16px Barlow,sans-serif;background:none;color:var(--ink);border:2px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer}
 nav button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#0a2240}
@@ -41,10 +42,14 @@ dd{font:800 32px "Barlow Condensed",sans-serif}
     <button id="latest" aria-pressed="true">Senaste målen</button>
     <button id="table" aria-pressed="false">Skytteligan</button>
   </nav>
+  <nav id="sub" hidden>
+    <button id="g" aria-pressed="true">Mål</button>
+    <button id="x" aria-pressed="false">xG</button>
+  </nav>
   <div id="out" aria-live="polite">Hämtar mål…</div>
 </main>
 <script>
-let goals = null, stats = {}, view = "latest", open = null;
+let goals = null, stats = {}, view = "latest", metric = "g", open = null, players = [];
 const out = document.getElementById("out");
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const day = d => new Date(d).toLocaleDateString("sv-SE", {weekday:"long", day:"numeric", month:"long", timeZone:"Europe/Stockholm"});
@@ -66,7 +71,8 @@ function row(key, id, name, lines) {
 
 function render() {
   if (!goals) return;
-  if (!goals.length) { out.textContent = "Inga mål insamlade än."; return; }
+  document.getElementById("sub").hidden = view !== "table";
+  if (view === "latest" && !goals.length) { out.textContent = "Inga mål insamlade än."; return; }
   if (view === "latest") {
     const matches = {};
     for (const g of goals) (matches[g.matchId + "-" + g.playerId] ??= []).push(g);
@@ -84,13 +90,18 @@ function render() {
     }
     out.innerHTML = html + "</ul>";
   } else {
-    const t = {};
-    for (const g of goals) {
-      t[g.playerId] ??= {id: g.playerId, name: g.player, team: g.team, n: 0};
-      t[g.playerId].n++;
-    }
-    const players = Object.values(t).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name, "sv"));
-    out.innerHTML = "<ul>" + players.map(p => row(p.id, p.id, p.name, `<span>${p.n} mål</span><small>${esc(p.team)}</small>`)).join("") + "</ul>";
+    const field = metric === "g" ? "total" : "xg";
+    const top = players.map(p => ({...p, v: Number(stats[p.id]?.[field] ?? NaN)}))
+      .filter(p => p.v > 0)
+      .sort((a, b) => b.v - a.v || a.name.localeCompare(b.name, "sv"));
+    const note = metric === "g" ? "Mål i klubblaget, säsongen 26/27" : "xG i ligan, säsongen 26/27";
+    let rank = 0;
+    out.innerHTML = `<small>${note}</small>` + (top.length ? "<ul>" + top.map((p, i) => {
+      if (!i || p.v !== top[i - 1].v) rank = i + 1;
+      const value = metric === "g" ? p.v + " mål" : "xG " + num(p.v);
+      const info = metric === "g" ? "" : `<small>${esc(stats[p.id].league)}</small>`;
+      return row(p.id, p.id, rank + ". " + p.name, `<span>${value}</span>${info}`);
+    }).join("") + "</ul>" : "<p>Ingen statistik ännu. Kör workflowet med daglig.</p>");
   }
 }
 
@@ -104,6 +115,7 @@ async function load() {
   try {
     goals = await json("goals.json");
     stats = (await json("state.json").catch(() => ({}))).stats || stats;
+    players = await json("players.json").catch(() => players);
     render();
   } catch (e) {
     if (!goals) out.textContent = "Kunde inte läsa goals.json.";
@@ -119,7 +131,14 @@ out.onclick = e => {
 for (const id of ["latest", "table"]) {
   document.getElementById(id).onclick = () => {
     view = id; open = null;
-    for (const b of document.querySelectorAll("nav button")) b.setAttribute("aria-pressed", b.id === id);
+    for (const b of [latest, table]) b.setAttribute("aria-pressed", b.id === id);
+    render();
+  };
+}
+for (const id of ["g", "x"]) {
+  document.getElementById(id).onclick = () => {
+    metric = id; open = null;
+    for (const b of document.querySelectorAll("#sub button")) b.setAttribute("aria-pressed", b.id === id);
     render();
   };
 }
