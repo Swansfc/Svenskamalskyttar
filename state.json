@@ -107,6 +107,70 @@
   "1081035": {
    "team": "Francs Borains",
    "teamId": 96953
+  },
+  "1460169": {
+   "team": "Salzburg",
+   "teamId": 10013
+  },
+  "289140": {
+   "team": "Ried",
+   "teamId": 10017
+  },
+  "1315910": {
+   "team": "Altach",
+   "teamId": 10008
+  },
+  "438825": {
+   "team": "Internacional",
+   "teamId": 8702
+  },
+  "1005369": {
+   "team": "Ludogorets Razgrad",
+   "teamId": 210173
+  },
+  "614167": {
+   "team": "Ludogorets Razgrad",
+   "teamId": 210173
+  },
+  "561838": {
+   "team": "Vancouver FC",
+   "teamId": 1436202
+  },
+  "455620": {
+   "team": "Qingdao Hainiu",
+   "teamId": 4183
+  },
+  "1628516": {
+   "team": "Dinamo Zagreb",
+   "teamId": 10156
+  },
+  "1329499": {
+   "team": "Osijek",
+   "teamId": 10157
+  },
+  "1034817": {
+   "team": "HNK Gorica",
+   "teamId": 206560
+  },
+  "261597": {
+   "team": "Omonia Nicosia",
+   "teamId": 8044
+  },
+  "528409": {
+   "team": "AEK Larnaca",
+   "teamId": 7797
+  },
+  "520670": {
+   "team": "Pafos FC",
+   "teamId": 2137
+  },
+  "748381": {
+   "team": "Apollon Limassol",
+   "teamId": 8003
+  },
+  "259603": {
+   "team": "Anorthosis",
+   "teamId": 6243
   }
  },
  "matches": {
@@ -294,13 +358,101 @@
    "away": "Bournemouth",
    "league": "EFL Cup"
   },
-  "6112420": {
-   "url": "/match/6112420",
-   "kickoff": "2026-12-10T20:00:00.000Z",
-   "home": "Brighton",
-   "away": "Monaco",
-   "league": "Conference League",
-   "done": true
+  "5846046": {
+   "done": false,
+   "kickoff": "2026-12-12T16:00:00.000Z",
+   "url": "/matches/wsg-tirol-vs-altach/13zyqz#5846046",
+   "home": "WSG Tirol",
+   "away": "Altach",
+   "league": "Bundesliga"
+  },
+  "5846044": {
+   "done": false,
+   "kickoff": "2026-12-13T13:30:00.000Z",
+   "url": "/matches/wolfsberger-ac-vs-salzburg/16mwjm#5846044",
+   "home": "Salzburg",
+   "away": "Wolfsberger AC",
+   "league": "Bundesliga"
+  },
+  "5846045": {
+   "done": false,
+   "kickoff": "2026-12-12T18:30:00.000Z",
+   "url": "/matches/rapid-wien-vs-ried/3bguo1#5846045",
+   "home": "Rapid Wien",
+   "away": "Ried",
+   "league": "Bundesliga"
+  },
+  "5765976": {
+   "done": false,
+   "kickoff": "2026-12-14T17:00:00.000Z",
+   "url": "/matches/dinamo-zagreb-vs-nk-lokomotiva/7woi8ww#5765976",
+   "home": "NK Lokomotiva",
+   "away": "Dinamo Zagreb",
+   "league": "HNL"
+  },
+  "5765977": {
+   "done": false,
+   "kickoff": "2026-12-13T17:00:00.000Z",
+   "url": "/matches/osijek-vs-nk-varazdin/3ey9t4#5765977",
+   "home": "Osijek",
+   "away": "NK Varaždin",
+   "league": "HNL"
+  },
+  "5975479": {
+   "done": false,
+   "kickoff": "2026-12-13T17:00:00.000Z",
+   "url": "/matches/aris-limassol-vs-apollon-limassol/ulybh#5975479",
+   "home": "Apollon Limassol",
+   "away": "Aris Limassol",
+   "league": "Cyprus League"
+  },
+  "5975483": {
+   "done": false,
+   "kickoff": "2026-12-14T17:00:00.000Z",
+   "url": "/matches/pafos-fc-vs-karmiotissa/1ewz6xo7#5975483",
+   "home": "Pafos FC",
+   "away": "Karmiotissa",
+   "league": "Cyprus League"
+  },
+  "5765974": {
+   "done": false,
+   "kickoff": "2026-12-12T14:00:00.000Z",
+   "url": "/matches/nk-istra-1961-vs-hnk-gorica/adqwfsz#5765974",
+   "home": "HNK Gorica",
+   "away": "NK Istra 1961",
+   "league": "HNL"
+  },
+  "5975477": {
+   "done": false,
+   "kickoff": "2026-12-13T14:00:00.000Z",
+   "url": "/matches/ael-limassol-vs-anorthosis/kw9eg#5975477",
+   "home": "Anorthosis",
+   "away": "AEL Limassol",
+   "league": "Cyprus League"
+  },
+  "5975482": {
+   "done": false,
+   "kickoff": "2026-12-15T17:00:00.000Z",
+   "url": "/matches/omonia-nicosia-vs-omonia-aradippou/639z4jv#5975482",
+   "home": "Omonia Aradippou",
+   "away": "Omonia Nicosia",
+   "league": "Cyprus League"
+  },
+  "5975478": {
+   "done": false,
+   "kickoff": "2026-12-12T17:00:00.000Z",
+   "url": "/matches/aek-larnaca-vs-apoel-nicosia/2892bk#5975478",
+   "home": "APOEL Nicosia",
+   "away": "AEK Larnaca",
+   "league": "Cyprus League"
+  },
+  "6533996": {
+   "done": false,
+   "kickoff": "2026-12-15T16:00:00.000Z",
+   "url": "/matches/levski-sofia-vs-ludogorets-razgrad/azw0ykv#6533996",
+   "home": "Levski Sofia",
+   "away": "Ludogorets Razgrad",
+   "league": "Cup"
   }
  },
  "stats": {
@@ -316,7 +468,7 @@
    "season": "2026/2027",
    "matches": 12,
    "goals": 0,
-   "xg": "1.91"
+   "xg": "2.01"
   },
   "1168311": {
    "league": "Premier League",
@@ -470,7 +622,7 @@
    "season": "2026/2027",
    "matches": 13,
    "goals": 0,
-   "xg": "0.71"
+   "xg": "0.55"
   },
   "281857": {
    "league": "First Division A",
@@ -492,6 +644,118 @@
    "matches": 25,
    "goals": 5,
    "xg": "4.09"
+  },
+  "1460169": {
+   "league": "Bundesliga",
+   "season": "2026/2027",
+   "matches": 1,
+   "goals": 0,
+   "xg": null
+  },
+  "289140": {
+   "league": "Bundesliga",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 6,
+   "xg": "4.62"
+  },
+  "1315910": {
+   "league": "Bundesliga",
+   "season": "2026/2027",
+   "matches": 6,
+   "goals": 0,
+   "xg": "0.12"
+  },
+  "438825": {
+   "league": "Série A",
+   "season": "2026",
+   "matches": 6,
+   "goals": 0,
+   "xg": null
+  },
+  "1005369": {
+   "league": "First Professional League",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 0,
+   "xg": null
+  },
+  "614167": {
+   "league": "First Professional League",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 0,
+   "xg": null
+  },
+  "561838": {
+   "league": "Premier League",
+   "season": "2026",
+   "matches": 10,
+   "goals": 0,
+   "xg": null
+  },
+  "455620": {
+   "league": "Super League",
+   "season": "2026",
+   "matches": 25,
+   "goals": 5,
+   "xg": null
+  },
+  "1628516": {
+   "league": "HNL",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 0,
+   "xg": null
+  },
+  "1329499": {
+   "league": "HNL",
+   "season": "2026/2027",
+   "matches": 5,
+   "goals": 0,
+   "xg": null
+  },
+  "1034817": {
+   "league": "HNL",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 0,
+   "xg": null
+  },
+  "261597": {
+   "league": "Cyprus League",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 2,
+   "xg": null
+  },
+  "528409": {
+   "league": "Cyprus League",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 0,
+   "xg": null
+  },
+  "520670": {
+   "league": "Cyprus League",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 1,
+   "xg": null
+  },
+  "748381": {
+   "league": "Cyprus League",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 2,
+   "xg": null
+  },
+  "259603": {
+   "league": "Cyprus League",
+   "season": "2026/2027",
+   "matches": 2,
+   "goals": 0,
+   "xg": null
   }
  }
 }
