@@ -55,10 +55,22 @@ def stat(node, *names):
 XG = ("expected_goals", "expected goals (xg)", "förväntade mål (xg)", "xg")
 
 
+def season_total(data):
+    """Mål i alla klubbturneringar 26/27 (kalenderårsligor: 2026)."""
+    senior = (((data.get("careerHistory") or {}).get("careerItems") or {}).get("senior") or {})
+    entries = senior.get("seasonEntries") or []
+    for season in ("2026/2027", "2026"):
+        hits = [e for e in entries if e.get("seasonName") == season]
+        if hits:
+            return sum(int(e.get("goals") or 0) for e in hits)
+    print(f'  VARNING: säsongens mål saknas för {data.get("name")}')
+    return None
+
+
 def season_stats(data):
     main = data.get("mainLeague") or {}
     first = data.get("firstSeasonStats") or {}
-    s = {"league": main.get("leagueName"), "season": main.get("season"),
+    s = {"total": season_total(data), "league": main.get("leagueName"), "season": main.get("season"),
          "matches": stat(main, "matches_uppercase", "matches", "matcher"),
          "goals": stat(main, "goals", "mål"),
          "xg": stat(main, *XG) or stat(first, *XG)}
@@ -156,6 +168,8 @@ def main():
         daily(players, state, now)
     else:
         live(players, state, goals, now)
+    ids = {p["id"] for p in players}
+    goals[:] = [g for g in goals if g["playerId"] in ids]
     save("state.json", state)
     save("goals.json", goals)
 
