@@ -174,14 +174,6 @@
   }
  },
  "matches": {
-  "5837306": {
-   "done": true,
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "url": "/matches/leyton-orient-vs-huddersfield-town/2q1kka#5837306",
-   "home": "Huddersfield",
-   "away": "Leyton Orient",
-   "league": "League One"
-  },
   "5795555": {
    "done": true,
    "kickoff": "2026-12-13T14:00:00.000Z",
@@ -206,14 +198,6 @@
    "away": "Nottm Forest",
    "league": "Premier League"
   },
-  "5795562": {
-   "done": true,
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "url": "/matches/leeds-united-vs-liverpool/2f6tdb#5795562",
-   "home": "Liverpool",
-   "away": "Leeds",
-   "league": "Premier League"
-  },
   "5795560": {
    "done": true,
    "kickoff": "2026-12-14T20:00:00.000Z",
@@ -230,62 +214,6 @@
    "away": "Aston Villa",
    "league": "Premier League"
   },
-  "5837004": {
-   "done": true,
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "url": "/matches/bristol-city-vs-west-ham-united/2ev37n#5837004",
-   "home": "West Ham",
-   "away": "Bristol City",
-   "league": "Championship"
-  },
-  "5837000": {
-   "done": true,
-   "kickoff": "2026-12-12T12:30:00.000Z",
-   "url": "/matches/preston-north-end-vs-middlesbrough/2dmxz9#5837000",
-   "home": "Preston",
-   "away": "Middlesbrough",
-   "league": "Championship"
-  },
-  "5837003": {
-   "done": true,
-   "kickoff": "2026-12-12T12:30:00.000Z",
-   "url": "/matches/west-bromwich-albion-vs-stoke-city/2xthw2#5837003",
-   "home": "Stoke",
-   "away": "West Brom",
-   "league": "Championship"
-  },
-  "5795561": {
-   "done": true,
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "url": "/matches/ipswich-town-vs-newcastle-united/3d1a38#5795561",
-   "home": "Ipswich",
-   "away": "Newcastle",
-   "league": "Premier League"
-  },
-  "5795559": {
-   "done": true,
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "url": "/matches/fulham-vs-brentford/38wlut#5795559",
-   "home": "Fulham",
-   "away": "Brentford",
-   "league": "Premier League"
-  },
-  "5836996": {
-   "done": true,
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "url": "/matches/cardiff-city-vs-southampton/2c4nkp#5836996",
-   "home": "Cardiff",
-   "away": "Southampton",
-   "league": "Championship"
-  },
-  "5836994": {
-   "done": true,
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "url": "/matches/blackburn-rovers-vs-derby-county/2xi6v0#5836994",
-   "home": "Blackburn",
-   "away": "Derby",
-   "league": "Championship"
-  },
   "5795556": {
    "done": true,
    "kickoff": "2026-12-13T14:00:00.000Z",
@@ -293,14 +221,6 @@
    "home": "Brighton",
    "away": "Everton",
    "league": "Premier League"
-  },
-  "5837002": {
-   "done": true,
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "url": "/matches/burnley-vs-sheffield-united/2cid6h#5837002",
-   "home": "Sheff Utd",
-   "away": "Burnley",
-   "league": "Championship"
   },
   "5811831": {
    "done": true,
@@ -326,22 +246,6 @@
    "away": "Sunderland",
    "league": "EFL Cup"
   },
-  "5811832": {
-   "done": true,
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "url": "/matches/lommel-vs-kortrijk/1xg6jc#5811832",
-   "home": "Kortrijk",
-   "away": "Lommel",
-   "league": "First Division A"
-  },
-  "1000015532": {
-   "done": true,
-   "kickoff": "2026-12-12T19:00:00.000Z",
-   "url": "/matches/francs-borains-vs-patro-eisden/vpglgwx#1000015532",
-   "home": "Francs Borains",
-   "away": "Patro Eisden",
-   "league": "First Division B"
-  },
   "5811827": {
    "done": true,
    "kickoff": "2026-12-13T12:30:00.000Z",
@@ -358,28 +262,12 @@
    "away": "Bournemouth",
    "league": "EFL Cup"
   },
-  "5846046": {
-   "done": true,
-   "kickoff": "2026-12-12T16:00:00.000Z",
-   "url": "/matches/wsg-tirol-vs-altach/13zyqz#5846046",
-   "home": "WSG Tirol",
-   "away": "Altach",
-   "league": "Bundesliga"
-  },
   "5846044": {
    "done": true,
    "kickoff": "2026-12-13T13:30:00.000Z",
    "url": "/matches/wolfsberger-ac-vs-salzburg/16mwjm#5846044",
    "home": "Salzburg",
    "away": "Wolfsberger AC",
-   "league": "Bundesliga"
-  },
-  "5846045": {
-   "done": true,
-   "kickoff": "2026-12-12T18:30:00.000Z",
-   "url": "/matches/rapid-wien-vs-ried/3bguo1#5846045",
-   "home": "Rapid Wien",
-   "away": "Ried",
    "league": "Bundesliga"
   },
   "5765976": {
@@ -414,14 +302,6 @@
    "away": "Karmiotissa",
    "league": "Cyprus League"
   },
-  "5765974": {
-   "done": true,
-   "kickoff": "2026-12-12T14:00:00.000Z",
-   "url": "/matches/nk-istra-1961-vs-hnk-gorica/adqwfsz#5765974",
-   "home": "HNK Gorica",
-   "away": "NK Istra 1961",
-   "league": "HNL"
-  },
   "5975477": {
    "done": true,
    "kickoff": "2026-12-13T14:00:00.000Z",
@@ -438,14 +318,6 @@
    "away": "Omonia Nicosia",
    "league": "Cyprus League"
   },
-  "5975478": {
-   "done": true,
-   "kickoff": "2026-12-12T17:00:00.000Z",
-   "url": "/matches/aek-larnaca-vs-apoel-nicosia/2892bk#5975478",
-   "home": "APOEL Nicosia",
-   "away": "AEK Larnaca",
-   "league": "Cyprus League"
-  },
   "6533996": {
    "done": false,
    "kickoff": "2026-12-15T16:00:00.000Z",
@@ -453,6 +325,38 @@
    "home": "Levski Sofia",
    "away": "Ludogorets Razgrad",
    "league": "Cup"
+  },
+  "6112412": {
+   "done": false,
+   "kickoff": "2026-12-17T20:00:00.000Z",
+   "url": "/matches/brann-vs-gent/2tfz41#6112412",
+   "home": "Gent",
+   "away": "Brann",
+   "league": "Conference League"
+  },
+  "5765980": {
+   "done": false,
+   "kickoff": "2026-12-18T17:00:00.000Z",
+   "url": "/matches/nk-istra-1961-vs-osijek/2632f0#5765980",
+   "home": "NK Istra 1961",
+   "away": "Osijek",
+   "league": "HNL"
+  },
+  "6112418": {
+   "done": false,
+   "kickoff": "2026-12-17T20:00:00.000Z",
+   "url": "/matches/pafos-fc-vs-heart-midlothian/16us0n#6112418",
+   "home": "Pafos FC",
+   "away": "Hearts",
+   "league": "Conference League"
+  },
+  "6112414": {
+   "done": false,
+   "kickoff": "2026-12-17T20:00:00.000Z",
+   "url": "/matches/panathinaikos-vs-brighton-hove-albion/3fy29q#6112414",
+   "home": "Panathinaikos",
+   "away": "Brighton",
+   "league": "Conference League"
   }
  },
  "stats": {
@@ -539,7 +443,7 @@
    "total": 0,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 7,
+   "matches": 8,
    "goals": 0,
    "xg": null
   },
@@ -763,7 +667,7 @@
    "total": 4,
    "league": "Cyprus League",
    "season": "2026/2027",
-   "matches": 12,
+   "matches": 13,
    "goals": 2,
    "xg": null
   },
