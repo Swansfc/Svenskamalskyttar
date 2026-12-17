@@ -251,7 +251,7 @@
    "league": "Cup"
   },
   "6112412": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-17T20:00:00.000Z",
    "url": "/matches/brann-vs-gent/2tfz41#6112412",
    "home": "Gent",
@@ -267,7 +267,7 @@
    "league": "HNL"
   },
   "6112418": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-17T20:00:00.000Z",
    "url": "/matches/pafos-fc-vs-heart-midlothian/16us0n#6112418",
    "home": "Pafos FC",
@@ -275,7 +275,7 @@
    "league": "Conference League"
   },
   "6112414": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-17T20:00:00.000Z",
    "url": "/matches/panathinaikos-vs-brighton-hove-albion/3fy29q#6112414",
    "home": "Panathinaikos",
