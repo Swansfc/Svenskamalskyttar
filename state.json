@@ -171,6 +171,18 @@
   "259603": {
    "team": "Anorthosis",
    "teamId": 6243
+  },
+  "940297": {
+   "team": "Klaksvik",
+   "teamId": 8106
+  },
+  "1334363": {
+   "team": "07 Vestur",
+   "teamId": 167964
+  },
+  "1351171": {
+   "team": "NSÍ Runavík",
+   "teamId": 8110
   }
  },
  "matches": {
@@ -189,30 +201,6 @@
    "home": "Hull",
    "away": "Tottenham",
    "league": "Premier League"
-  },
-  "5795557": {
-   "done": true,
-   "kickoff": "2026-12-13T16:30:00.000Z",
-   "url": "/matches/coventry-city-vs-aston-villa/2yl0wq#5795557",
-   "home": "Coventry",
-   "away": "Aston Villa",
-   "league": "Premier League"
-  },
-  "5811831": {
-   "done": true,
-   "kickoff": "2026-12-13T18:15:00.000Z",
-   "url": "/matches/gent-vs-sttruiden/3axza7#5811831",
-   "home": "Gent",
-   "away": "St.Truiden",
-   "league": "First Division A"
-  },
-  "5811833": {
-   "done": true,
-   "kickoff": "2026-12-13T17:30:00.000Z",
-   "url": "/matches/union-stgilloise-vs-kv-mechelen/25y97m#5811833",
-   "home": "KV Mechelen",
-   "away": "Union St.Gilloise",
-   "league": "First Division A"
   },
   "6532339": {
    "done": true,
@@ -237,22 +225,6 @@
    "home": "NK Lokomotiva",
    "away": "Dinamo Zagreb",
    "league": "HNL"
-  },
-  "5765977": {
-   "done": true,
-   "kickoff": "2026-12-13T17:00:00.000Z",
-   "url": "/matches/osijek-vs-nk-varazdin/3ey9t4#5765977",
-   "home": "Osijek",
-   "away": "NK Varaždin",
-   "league": "HNL"
-  },
-  "5975479": {
-   "done": true,
-   "kickoff": "2026-12-13T17:00:00.000Z",
-   "url": "/matches/aris-limassol-vs-apollon-limassol/ulybh#5975479",
-   "home": "Apollon Limassol",
-   "away": "Aris Limassol",
-   "league": "Cyprus League"
   },
   "5975483": {
    "done": true,
@@ -389,6 +361,38 @@
    "home": "Bristol City",
    "away": "Cardiff",
    "league": "Championship"
+  },
+  "5795571": {
+   "done": false,
+   "kickoff": "2026-12-19T17:30:00.000Z",
+   "url": "/matches/tottenham-hotspur-vs-liverpool/2gg3ek#5795571",
+   "home": "Liverpool",
+   "away": "Tottenham",
+   "league": "Premier League"
+  },
+  "5811840": {
+   "done": false,
+   "kickoff": "2026-12-19T19:45:00.000Z",
+   "url": "/matches/lommel-vs-raal-la-louviere/9l2ekpyi#5811840",
+   "home": "Lommel",
+   "away": "RAAL La Louvière",
+   "league": "First Division A"
+  },
+  "1000015538": {
+   "done": false,
+   "kickoff": "2026-12-19T19:00:00.000Z",
+   "url": "/matches/francs-borains-vs-club-brugge-nxt/aags2cpf#1000015538",
+   "home": "Club Brugge NXT",
+   "away": "Francs Borains",
+   "league": "First Division B"
+  },
+  "5975486": {
+   "done": false,
+   "kickoff": "2026-12-19T17:00:00.000Z",
+   "url": "/matches/anorthosis-vs-apollon-limassol/1of9pk#5975486",
+   "home": "Anorthosis",
+   "away": "Apollon Limassol",
+   "league": "Cyprus League"
   }
  },
  "stats": {
@@ -732,6 +736,30 @@
    "league": "Cyprus League",
    "season": "2026/2027",
    "matches": 2,
+   "goals": 0,
+   "xg": null
+  },
+  "940297": {
+   "total": 1,
+   "league": "Premier League",
+   "season": "2026",
+   "matches": 9,
+   "goals": 0,
+   "xg": null
+  },
+  "1334363": {
+   "total": null,
+   "league": "Premier League",
+   "season": "2026",
+   "matches": 21,
+   "goals": 5,
+   "xg": null
+  },
+  "1351171": {
+   "total": 0,
+   "league": "Premier League",
+   "season": "2026",
+   "matches": 15,
    "goals": 0,
    "xg": null
   }
