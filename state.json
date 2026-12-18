@@ -519,7 +519,7 @@
    "league": "Conference League"
   },
   "5765980": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-18T17:00:00.000Z",
    "url": "/matches/nk-istra-1961-vs-osijek/2632f0#5765980",
    "home": "NK Istra 1961",
@@ -767,7 +767,7 @@
    "league": "Bundesliga"
   },
   "6112528": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-17T20:00:00.000Z",
    "url": "/matches/jablonec-vs-iberia-1999/1ipms513#6112528",
    "home": "Jablonec",
@@ -799,7 +799,7 @@
    "league": "Cyprus League"
   },
   "6839081": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-18T17:00:00.000Z",
    "url": "/matches/nice-vs-toulouse/38dxtn#6839081",
    "home": "Nice",
@@ -823,7 +823,7 @@
    "league": "NB I"
   },
   "6112530": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-17T20:00:00.000Z",
    "url": "/matches/kups-vs-nordsjaelland/164hhd#6112530",
    "home": "Nordsjælland",
@@ -847,7 +847,7 @@
    "league": "2. Bundesliga"
   },
   "6112504": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-17T20:00:00.000Z",
    "url": "/matches/fc-kobenhavn-vs-universitatea-craiova/1iupdmsm#6112504",
    "home": "Universitatea Craiova",
@@ -871,7 +871,7 @@
    "league": "Super League 2"
   },
   "6112537": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-17T20:00:00.000Z",
    "url": "/matches/agf-vs-inter-club-descaldes/2prff8#6112537",
    "home": "Inter Club d'Escaldes",

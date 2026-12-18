@@ -1,5 +1,20 @@
 [
  {
+  "matchId": "6839081",
+  "playerId": "1717493",
+  "player": "Sion Oppong",
+  "minute": 69,
+  "added": null,
+  "date": "2026-12-18T17:00:00.000Z",
+  "home": "Nice",
+  "away": "Toulouse",
+  "score": "3–1",
+  "xg": 0.09,
+  "league": "Coupe de France",
+  "country": "Frankrike",
+  "team": "Toulouse"
+ },
+ {
   "matchId": "6112412",
   "playerId": "1355206",
   "player": "Momodou Sonko",
