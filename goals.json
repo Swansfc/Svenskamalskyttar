@@ -1,5 +1,35 @@
 [
  {
+  "matchId": "6839104",
+  "playerId": "1156569",
+  "player": "Sebastian Nanasi",
+  "minute": 36,
+  "added": null,
+  "date": "2026-12-18T19:45:00.000Z",
+  "home": "US Oberlauterbach/Eberbach",
+  "away": "Strasbourg",
+  "score": "0–8",
+  "xg": 1.18,
+  "league": "Coupe de France",
+  "country": "Frankrike",
+  "team": "Strasbourg"
+ },
+ {
+  "matchId": "6839104",
+  "playerId": "1156569",
+  "player": "Sebastian Nanasi",
+  "minute": 19,
+  "added": null,
+  "date": "2026-12-18T19:45:00.000Z",
+  "home": "US Oberlauterbach/Eberbach",
+  "away": "Strasbourg",
+  "score": "0–8",
+  "xg": 1.18,
+  "league": "Coupe de France",
+  "country": "Frankrike",
+  "team": "Strasbourg"
+ },
+ {
   "matchId": "6839081",
   "playerId": "1717493",
   "player": "Sion Oppong",
