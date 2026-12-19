@@ -631,7 +631,7 @@
    "league": "Premier League"
   },
   "5811840": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T19:45:00.000Z",
    "url": "/matches/lommel-vs-raal-la-louviere/9l2ekpyi#5811840",
    "home": "Lommel",
@@ -639,7 +639,7 @@
    "league": "First Division A"
   },
   "1000015538": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T19:00:00.000Z",
    "url": "/matches/francs-borains-vs-club-brugge-nxt/aags2cpf#1000015538",
    "home": "Club Brugge NXT",
