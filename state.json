@@ -623,7 +623,7 @@
    "league": "Championship"
   },
   "5795571": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T17:30:00.000Z",
    "url": "/matches/tottenham-hotspur-vs-liverpool/2gg3ek#5795571",
    "home": "Liverpool",
@@ -647,7 +647,7 @@
    "league": "First Division B"
   },
   "5975486": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T17:00:00.000Z",
    "url": "/matches/anorthosis-vs-apollon-limassol/1of9pk#5975486",
    "home": "Anorthosis",
@@ -743,7 +743,7 @@
    "league": "2. Bundesliga"
   },
   "5865528": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T17:30:00.000Z",
    "url": "/matches/ujpest-vs-ferencvaros/26rgqz#5865528",
    "home": "Újpest",
@@ -759,7 +759,7 @@
    "league": "Bundesliga"
   },
   "5881266": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T17:30:00.000Z",
    "url": "/matches/borussia-dortmund-vs-rb-leipzig/85331u9#5881266",
    "home": "RB Leipzig",
@@ -831,7 +831,7 @@
    "league": "Conference League"
   },
   "5943325": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T18:00:00.000Z",
    "url": "/matches/atromitos-vs-kifisia-fc/1l14um4c#5943325",
    "home": "Kifisia FC",
@@ -855,7 +855,7 @@
    "league": "Conference League"
   },
   "5943324": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T17:30:00.000Z",
    "url": "/matches/paok-thessaloniki-vs-asteras-tripolis/1twhyw0#5943324",
    "home": "Asteras Tripolis",
@@ -1659,9 +1659,9 @@
    "total": 1,
    "league": "Super League",
    "season": "2026/2027",
-   "matches": 10,
-   "goals": 1,
-   "xg": "1.35"
+   "matches": 11,
+   "goals": 2,
+   "xg": "1.95"
   },
   "466995": {
    "total": 0,
