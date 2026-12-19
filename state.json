@@ -543,7 +543,7 @@
    "league": "Conference League"
   },
   "5811837": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T15:00:00.000Z",
    "url": "/matches/kv-mechelen-vs-sk-beveren/2ata4g#5811837",
    "home": "SK Beveren",
@@ -551,7 +551,7 @@
    "league": "First Division A"
   },
   "5795570": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T15:00:00.000Z",
    "url": "/matches/leeds-united-vs-fulham/2s5tto#5795570",
    "home": "Leeds",
@@ -559,7 +559,7 @@
    "league": "Premier League"
   },
   "5795567": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T12:30:00.000Z",
    "url": "/matches/brentford-vs-newcastle-united/3dgf4m#5795567",
    "home": "Brentford",
@@ -567,7 +567,7 @@
    "league": "Premier League"
   },
   "5837320": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T15:00:00.000Z",
    "url": "/matches/leyton-orient-vs-notts-county/2qaiui#5837320",
    "home": "Leyton Orient",
@@ -575,7 +575,7 @@
    "league": "League One"
   },
   "5837009": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T15:00:00.000Z",
    "url": "/matches/lincoln-city-vs-derby-county/2uzxwi#5837009",
    "home": "Derby",
@@ -583,7 +583,7 @@
    "league": "Championship"
   },
   "5837008": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T15:00:00.000Z",
    "url": "/matches/burnley-vs-stoke-city/2smptk#5837008",
    "home": "Burnley",
@@ -591,7 +591,7 @@
    "league": "Championship"
   },
   "5837014": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T12:30:00.000Z",
    "url": "/matches/preston-north-end-vs-swansea-city/2sy5pw#5837014",
    "home": "Swansea",
@@ -599,7 +599,7 @@
    "league": "Championship"
   },
   "5795572": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T15:00:00.000Z",
    "url": "/matches/manchester-city-vs-hull-city/2fahgx#5795572",
    "home": "Man City",
@@ -615,7 +615,7 @@
    "league": "HNL"
   },
   "5837007": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T12:30:00.000Z",
    "url": "/matches/cardiff-city-vs-bristol-city/2bqm9d#5837007",
    "home": "Bristol City",
@@ -735,7 +735,7 @@
    "league": "First Division A"
   },
   "5881770": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T12:00:00.000Z",
    "url": "/matches/wolfsburg-vs-arminia-bielefeld/2vd539#5881770",
    "home": "Wolfsburg",
@@ -775,7 +775,7 @@
    "league": "Conference League"
   },
   "5881261": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T14:30:00.000Z",
    "url": "/matches/bayer-leverkusen-vs-eintracht-frankfurt/2obzwc#5881261",
    "home": "Leverkusen",
@@ -863,7 +863,7 @@
    "league": "Super League"
   },
   "6140303": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T13:00:00.000Z",
    "url": "/matches/niki-volou-vs-athens-kallithea-fc/1m979d#6140303",
    "home": "Niki Volou",
@@ -887,7 +887,7 @@
    "league": "Super League 2"
   },
   "5881769": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T12:00:00.000Z",
    "url": "/matches/st-pauli-vs-hertha-bsc/27dtj2#5881769",
    "home": "St. Pauli",
