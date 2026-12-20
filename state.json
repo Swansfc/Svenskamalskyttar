@@ -779,7 +779,7 @@
    "league": "Cyprus League"
   },
   "5811844": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T18:15:00.000Z",
    "url": "/matches/gent-vs-westerlo/3azoz7#5811844",
    "home": "Westerlo",
@@ -795,7 +795,7 @@
    "league": "Premier League"
   },
   "5811841": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T17:30:00.000Z",
    "url": "/matches/union-stgilloise-vs-club-brugge/27aoae#5811841",
    "home": "Union St.Gilloise",
@@ -827,7 +827,7 @@
    "league": "Premier League"
   },
   "5795566": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T16:30:00.000Z",
    "url": "/matches/arsenal-vs-manchester-united/3c3mu0#5795566",
    "home": "Arsenal",
@@ -875,7 +875,7 @@
    "league": "NB I"
   },
   "5881267": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T18:30:00.000Z",
    "url": "/matches/borussia-monchengladbach-vs-schalke-04/3at9ih#5881267",
    "home": "Schalke 04",
@@ -1163,7 +1163,7 @@
    "league": "Serie B"
   },
   "5749795": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T17:00:00.000Z",
    "url": "/matches/udinese-vs-genoa/2xlf1t#5749795",
    "home": "Genoa",
