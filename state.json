@@ -491,25 +491,149 @@
   "1723452": {
    "team": "Fram Reykjavík",
    "teamId": 6291
+  },
+  "1231712": {
+   "team": "Brommapojkarna",
+   "teamId": 8501
+  },
+  "1170951": {
+   "team": "Östers IF",
+   "teamId": 8641
+  },
+  "1173296": {
+   "team": "Tvååkers IF",
+   "teamId": 241285
+  },
+  "520664": {
+   "team": "Persija Jakarta",
+   "teamId": 165191
+  },
+  "939780": {
+   "team": "Atalanta",
+   "teamId": 8524
+  },
+  "1607014": {
+   "team": "Fiorentina",
+   "teamId": 8535
+  },
+  "1615459": {
+   "team": "Como",
+   "teamId": 10171
+  },
+  "1014630": {
+   "team": "Bologna",
+   "teamId": 9857
+  },
+  "322003": {
+   "team": "Udinese",
+   "teamId": 8600
+  },
+  "1156568": {
+   "team": "Hellas Verona",
+   "teamId": 9876
+  },
+  "1427017": {
+   "team": "Carrarese",
+   "teamId": 6488
+  },
+  "822589": {
+   "team": "Parma",
+   "teamId": 10167
+  },
+  "1311977": {
+   "team": "Lecce",
+   "teamId": 9888
+  },
+  "1091015": {
+   "team": "Juve Stabia",
+   "teamId": 6106
+  },
+  "837060": {
+   "team": "Västerås SK",
+   "teamId": 6194
+  },
+  "932282": {
+   "team": "Daejeon Hana Citizen",
+   "teamId": 133900
+  },
+  "259307": {
+   "team": "Ulsan HD FC",
+   "teamId": 133896
+  },
+  "1165208": {
+   "team": "Ansan Greeners",
+   "teamId": 821875
+  },
+  "1608454": {
+   "team": "SC Heerenveen",
+   "teamId": 10228
+  },
+  "1109476": {
+   "team": "FC Groningen",
+   "teamId": 8674
+  },
+  "1457824": {
+   "team": "FC Groningen",
+   "teamId": 8674
+  },
+  "1159831": {
+   "team": "Excelsior",
+   "teamId": 10218
+  },
+  "1429600": {
+   "team": "Vitesse",
+   "teamId": 8277
+  },
+  "658222": {
+   "team": "Go Ahead Eagles",
+   "teamId": 6433
+  },
+  "1693295": {
+   "team": "FC Groningen",
+   "teamId": 8674
+  },
+  "1209238": {
+   "team": "FC Emmen",
+   "teamId": 6660
+  },
+  "1720296": {
+   "team": "FC Groningen",
+   "teamId": 8674
+  },
+  "510399": {
+   "team": "Fortuna Sittard",
+   "teamId": 6422
+  },
+  "1603365": {
+   "team": "Excelsior",
+   "teamId": 10218
+  },
+  "1430319": {
+   "team": "Willem II",
+   "teamId": 8525
+  },
+  "1232944": {
+   "team": "FC Den Bosch",
+   "teamId": 9835
+  },
+  "1338070": {
+   "team": "Jong FC Utrecht",
+   "teamId": 278960
+  },
+  "1873039": {
+   "team": "Jong AZ Alkmaar",
+   "teamId": 681217
+  },
+  "1626900": {
+   "team": "Heracles",
+   "teamId": 9791
+  },
+  "1677100": {
+   "team": "FC Dordrecht",
+   "teamId": 6631
   }
  },
  "matches": {
-  "6532339": {
-   "done": true,
-   "kickoff": "2026-12-16T19:30:00.000Z",
-   "url": "/matches/sunderland-vs-crystal-palace/2rojsh#6532339",
-   "home": "Crystal Palace",
-   "away": "Sunderland",
-   "league": "EFL Cup"
-  },
-  "6532340": {
-   "done": true,
-   "kickoff": "2026-12-16T20:00:00.000Z",
-   "url": "/matches/liverpool-vs-afc-bournemouth/2he69q#6532340",
-   "home": "Liverpool",
-   "away": "Bournemouth",
-   "league": "EFL Cup"
-  },
   "6112412": {
    "done": true,
    "kickoff": "2026-12-17T20:00:00.000Z",
@@ -909,6 +1033,198 @@
    "home": "Sunderland U21",
    "away": "Fulham U21",
    "league": "Premier League 2"
+  },
+  "5832998": {
+   "done": false,
+   "kickoff": "2026-12-18T19:00:00.000Z",
+   "url": "/matches/fc-volendam-vs-fc-emmen/1gcv7j#5832998",
+   "home": "FC Volendam",
+   "away": "FC Emmen",
+   "league": "Eerste Divisie"
+  },
+  "5832996": {
+   "done": false,
+   "kickoff": "2026-12-18T19:00:00.000Z",
+   "url": "/matches/de-graafschap-vs-heracles/2rw062#5832996",
+   "home": "De Graafschap",
+   "away": "Heracles",
+   "league": "Eerste Divisie"
+  },
+  "5832995": {
+   "done": false,
+   "kickoff": "2026-12-19T19:00:00.000Z",
+   "url": "/matches/almere-city-fc-vs-vitesse/19q976#5832995",
+   "home": "Almere City FC",
+   "away": "Vitesse",
+   "league": "Eerste Divisie"
+  },
+  "5832997": {
+   "done": false,
+   "kickoff": "2026-12-18T19:00:00.000Z",
+   "url": "/matches/fc-dordrecht-vs-fc-den-bosch/28q08m#5832997",
+   "home": "FC Dordrecht",
+   "away": "FC Den Bosch",
+   "league": "Eerste Divisie"
+  },
+  "5749793": {
+   "done": false,
+   "kickoff": "2026-12-20T11:30:00.000Z",
+   "url": "/matches/fiorentina-vs-bologna/2spifh#5749793",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "league": "Serie A"
+  },
+  "5967218": {
+   "done": false,
+   "kickoff": "2026-12-18T19:30:00.000Z",
+   "url": "/matches/cremonese-vs-hellas-verona/2l14kv#5967218",
+   "home": "Hellas Verona",
+   "away": "Cremonese",
+   "league": "Serie B"
+  },
+  "5837177": {
+   "done": false,
+   "kickoff": "2026-12-22T19:45:00.000Z",
+   "url": "/matches/leyton-orient-vs-mansfield-town/2qa4tr#5837177",
+   "home": "Mansfield",
+   "away": "Leyton Orient",
+   "league": "League One"
+  },
+  "5749796": {
+   "done": false,
+   "kickoff": "2026-12-18T19:45:00.000Z",
+   "url": "/matches/inter-vs-lecce/2u5qhi#5749796",
+   "home": "Lecce",
+   "away": "Inter",
+   "league": "Serie A"
+  },
+  "5832999": {
+   "done": false,
+   "kickoff": "2026-12-18T19:00:00.000Z",
+   "url": "/matches/helmond-sport-vs-jong-az-alkmaar/30lz4m98#5832999",
+   "home": "Helmond Sport",
+   "away": "Jong AZ Alkmaar",
+   "league": "Eerste Divisie"
+  },
+  "5781840": {
+   "done": false,
+   "kickoff": "2026-12-19T17:45:00.000Z",
+   "url": "/matches/fortuna-sittard-vs-sparta-rotterdam/1vb764#5781840",
+   "home": "Fortuna Sittard",
+   "away": "Sparta Rotterdam",
+   "league": "Eredivisie"
+  },
+  "5781841": {
+   "done": false,
+   "kickoff": "2026-12-20T15:45:00.000Z",
+   "url": "/matches/go-ahead-eagles-vs-ajax/1v7z64#5781841",
+   "home": "Go Ahead Eagles",
+   "away": "Ajax",
+   "league": "Eredivisie"
+  },
+  "6011968": {
+   "done": false,
+   "kickoff": "2026-12-22T12:00:00.000Z",
+   "url": "/matches/persija-jakarta-vs-persijap-jepara/p2m09er#6011968",
+   "home": "Persijap Jepara",
+   "away": "Persija Jakarta",
+   "league": "Super League"
+  },
+  "6112389": {
+   "done": false,
+   "kickoff": "2026-12-17T20:00:00.000Z",
+   "url": "/matches/mjallby-vs-atalanta/2ajmz2#6112389",
+   "home": "Atalanta",
+   "away": "Mjällby",
+   "league": "Conference League"
+  },
+  "5749792": {
+   "done": false,
+   "kickoff": "2026-12-20T19:45:00.000Z",
+   "url": "/matches/atalanta-vs-napoli/2ss9sz#5749792",
+   "home": "Atalanta",
+   "away": "Napoli",
+   "league": "Serie A"
+  },
+  "5781846": {
+   "done": false,
+   "kickoff": "2026-12-18T19:00:00.000Z",
+   "url": "/matches/telstar-vs-willem-ii/1ug1bb#5781846",
+   "home": "Telstar",
+   "away": "Willem II",
+   "league": "Eredivisie"
+  },
+  "5967211": {
+   "done": false,
+   "kickoff": "2026-12-19T14:00:00.000Z",
+   "url": "/matches/carrarese-vs-avellino/1fyee9#5967211",
+   "home": "Carrarese",
+   "away": "Avellino",
+   "league": "Serie B"
+  },
+  "5749795": {
+   "done": false,
+   "kickoff": "2026-12-20T17:00:00.000Z",
+   "url": "/matches/udinese-vs-genoa/2xlf1t#5749795",
+   "home": "Genoa",
+   "away": "Udinese",
+   "league": "Serie A"
+  },
+  "5833003": {
+   "done": false,
+   "kickoff": "2026-12-19T15:30:00.000Z",
+   "url": "/matches/vvv-venlo-vs-jong-fc-utrecht/j5on4v3#5833003",
+   "home": "VVV-Venlo",
+   "away": "Jong FC Utrecht",
+   "league": "Eerste Divisie"
+  },
+  "5749797": {
+   "done": false,
+   "kickoff": "2026-12-19T14:00:00.000Z",
+   "url": "/matches/sassuolo-vs-parma/2pn5k8#5749797",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "league": "Serie A"
+  },
+  "5749790": {
+   "done": false,
+   "kickoff": "2026-12-19T17:00:00.000Z",
+   "url": "/matches/milan-vs-como/2whyl8#5749790",
+   "home": "Milan",
+   "away": "Como",
+   "league": "Serie A"
+  },
+  "5967214": {
+   "done": false,
+   "kickoff": "2026-12-19T14:00:00.000Z",
+   "url": "/matches/juve-stabia-vs-mantova/2465ij#5967214",
+   "home": "Juve Stabia",
+   "away": "Mantova",
+   "league": "Serie B"
+  },
+  "5781842": {
+   "done": false,
+   "kickoff": "2026-12-20T13:30:00.000Z",
+   "url": "/matches/cambuur-vs-fc-groningen/28okiz#5781842",
+   "home": "Cambuur",
+   "away": "FC Groningen",
+   "league": "Eredivisie"
+  },
+  "5781848": {
+   "done": false,
+   "kickoff": "2026-12-19T15:30:00.000Z",
+   "url": "/matches/excelsior-vs-az-alkmaar/3ggw05#5781848",
+   "home": "Excelsior",
+   "away": "AZ Alkmaar",
+   "league": "Eredivisie"
+  },
+  "5781844": {
+   "done": false,
+   "kickoff": "2026-12-19T20:00:00.000Z",
+   "url": "/matches/fc-utrecht-vs-sc-heerenveen/3cpmaw#5781844",
+   "home": "FC Utrecht",
+   "away": "SC Heerenveen",
+   "league": "Eredivisie"
   }
  },
  "stats": {
@@ -916,9 +1232,9 @@
    "total": 10,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 14,
+   "matches": 15,
    "goals": 7,
-   "xg": "7.63"
+   "xg": "8.14"
   },
   "664500": {
    "total": 4,
@@ -940,7 +1256,7 @@
    "total": 1,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 7,
+   "matches": 8,
    "goals": 1,
    "xg": "0.17"
   },
@@ -948,7 +1264,7 @@
    "total": 2,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 10,
+   "matches": 11,
    "goals": 2,
    "xg": "1.21"
   },
@@ -956,7 +1272,7 @@
    "total": 0,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 12,
+   "matches": 13,
    "goals": 0,
    "xg": "0.30"
   },
@@ -972,7 +1288,7 @@
    "total": 0,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 21,
+   "matches": 22,
    "goals": null,
    "xg": null
   },
@@ -995,7 +1311,7 @@
    "total": 0,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 8,
+   "matches": 9,
    "goals": 0,
    "xg": null
   },
@@ -1027,9 +1343,9 @@
    "total": 0,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 7,
+   "matches": 8,
    "goals": 0,
-   "xg": "0.16"
+   "xg": "0.17"
   },
   "1186615": {
    "total": 0,
@@ -1043,7 +1359,7 @@
    "total": 0,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 17,
+   "matches": 18,
    "goals": null,
    "xg": null
   },
@@ -1099,7 +1415,7 @@
    "total": 1,
    "league": "First Division A",
    "season": "2026/2027",
-   "matches": 13,
+   "matches": 14,
    "goals": 0,
    "xg": "0.55"
   },
@@ -1243,7 +1559,7 @@
    "total": 2,
    "league": "Cyprus League",
    "season": "2026/2027",
-   "matches": 13,
+   "matches": 14,
    "goals": 2,
    "xg": null
   },
@@ -1387,7 +1703,7 @@
    "total": 2,
    "league": "Bundesliga",
    "season": "2026/2027",
-   "matches": 11,
+   "matches": 12,
    "goals": 1,
    "xg": "0.55"
   },
@@ -1411,9 +1727,9 @@
    "total": 5,
    "league": "2. Bundesliga",
    "season": "2026/2027",
-   "matches": 15,
+   "matches": 16,
    "goals": 5,
-   "xg": "2.53"
+   "xg": "2.77"
   },
   "647900": {
    "total": 1,
@@ -1435,9 +1751,9 @@
    "total": 1,
    "league": "2. Bundesliga",
    "season": "2026/2027",
-   "matches": 13,
+   "matches": 14,
    "goals": 1,
-   "xg": "0.60"
+   "xg": "0.63"
   },
   "1436271": {
    "total": 0,
@@ -1459,7 +1775,7 @@
    "total": 3,
    "league": "2. Bundesliga",
    "season": "2026/2027",
-   "matches": 5,
+   "matches": 6,
    "goals": 1,
    "xg": "0.16"
   },
@@ -1643,9 +1959,9 @@
    "total": 1,
    "league": "Super League",
    "season": "2026/2027",
-   "matches": 12,
+   "matches": 13,
    "goals": 0,
-   "xg": "0.76"
+   "xg": "0.81"
   },
   "1015654": {
    "total": 2,
@@ -1656,7 +1972,7 @@
    "xg": "0.69"
   },
   "961305": {
-   "total": 1,
+   "total": 2,
    "league": "Super League",
    "season": "2026/2027",
    "matches": 11,
@@ -1893,6 +2209,286 @@
    "season": "2026",
    "matches": 23,
    "goals": 3,
+   "xg": null
+  },
+  "1231712": {
+   "total": 0,
+   "league": "Allsvenskan",
+   "season": "2026",
+   "matches": 29,
+   "goals": 1,
+   "xg": "2.60"
+  },
+  "1170951": {
+   "total": 1,
+   "league": "Superettan",
+   "season": "2026",
+   "matches": 18,
+   "goals": 1,
+   "xg": null
+  },
+  "1173296": {
+   "total": 1,
+   "league": "Ettan Soedra",
+   "season": "2026",
+   "matches": 0,
+   "goals": 1,
+   "xg": null
+  },
+  "520664": {
+   "total": 12,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 11,
+   "xg": null
+  },
+  "939780": {
+   "total": null,
+   "league": "Serie A",
+   "season": "2025/2026",
+   "matches": 28,
+   "goals": 1,
+   "xg": null
+  },
+  "1607014": {
+   "total": 4,
+   "league": "Serie A",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 3,
+   "xg": "3.41"
+  },
+  "1615459": {
+   "total": 0,
+   "league": "Serie A",
+   "season": "2026/2027",
+   "matches": 2,
+   "goals": 0,
+   "xg": null
+  },
+  "1014630": {
+   "total": 0,
+   "league": "Serie A",
+   "season": "2026/2027",
+   "matches": 5,
+   "goals": 0,
+   "xg": "0.13"
+  },
+  "322003": {
+   "total": 1,
+   "league": "Serie A",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 1,
+   "xg": "0.65"
+  },
+  "1156568": {
+   "total": 5,
+   "league": "Serie B",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 4,
+   "xg": "3.75"
+  },
+  "1427017": {
+   "total": 2,
+   "league": "Serie B",
+   "season": "2026/2027",
+   "matches": 18,
+   "goals": 2,
+   "xg": "1.69"
+  },
+  "822589": {
+   "total": 1,
+   "league": "Serie A",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 1,
+   "xg": "0.32"
+  },
+  "1311977": {
+   "total": 1,
+   "league": "Serie A",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 1,
+   "xg": "1.53"
+  },
+  "1091015": {
+   "total": 0,
+   "league": "Serie B",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 0,
+   "xg": "1.22"
+  },
+  "837060": {
+   "total": 1,
+   "league": "Allsvenskan",
+   "season": "2026",
+   "matches": 22,
+   "goals": 1,
+   "xg": "4.34"
+  },
+  "932282": {
+   "total": 0,
+   "league": "K-League 1",
+   "season": "2026",
+   "matches": 38,
+   "goals": 7,
+   "xg": "7.65"
+  },
+  "259307": {
+   "total": 0,
+   "league": "K-League 1",
+   "season": "2026",
+   "matches": 36,
+   "goals": 0,
+   "xg": "0.89"
+  },
+  "1165208": {
+   "total": 0,
+   "league": "K League 2",
+   "season": "2026",
+   "matches": 29,
+   "goals": 0,
+   "xg": null
+  },
+  "1608454": {
+   "total": 0,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 0,
+   "xg": "1.27"
+  },
+  "1109476": {
+   "total": 4,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 4,
+   "xg": "2.13"
+  },
+  "1457824": {
+   "total": null,
+   "league": "Eredivisie",
+   "season": "2025/2026",
+   "matches": 1,
+   "goals": 0,
+   "xg": null
+  },
+  "1159831": {
+   "total": 2,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 2,
+   "xg": "0.83"
+  },
+  "1429600": {
+   "total": 0,
+   "league": "Eerste Divisie",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 0,
+   "xg": null
+  },
+  "658222": {
+   "total": 4,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 4,
+   "xg": "3.39"
+  },
+  "1693295": {
+   "total": 0,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 3,
+   "goals": 0,
+   "xg": null
+  },
+  "1209238": {
+   "total": 15,
+   "league": "Eerste Divisie",
+   "season": "2026/2027",
+   "matches": 18,
+   "goals": 13,
+   "xg": null
+  },
+  "1720296": {
+   "total": 0,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 0,
+   "xg": null
+  },
+  "510399": {
+   "total": 1,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 0,
+   "xg": "1.19"
+  },
+  "1603365": {
+   "total": 0,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 2,
+   "goals": 0,
+   "xg": null
+  },
+  "1430319": {
+   "total": 0,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 3,
+   "goals": 0,
+   "xg": null
+  },
+  "1232944": {
+   "total": 9,
+   "league": "Eerste Divisie",
+   "season": "2026/2027",
+   "matches": 19,
+   "goals": 9,
+   "xg": null
+  },
+  "1338070": {
+   "total": 0,
+   "league": "Eerste Divisie",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 0,
+   "xg": null
+  },
+  "1873039": {
+   "total": null,
+   "league": "Eerste Divisie",
+   "season": "2025/2026",
+   "matches": 4,
+   "goals": 0,
+   "xg": null
+  },
+  "1626900": {
+   "total": 0,
+   "league": "Eerste Divisie",
+   "season": "2026/2027",
+   "matches": 3,
+   "goals": 0,
+   "xg": null
+  },
+  "1677100": {
+   "total": 0,
+   "league": "Eerste Divisie",
+   "season": "2026/2027",
+   "matches": 1,
+   "goals": 0,
    "xg": null
   }
  }
