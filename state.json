@@ -1035,7 +1035,7 @@
    "league": "Premier League 2"
   },
   "5832998": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-18T19:00:00.000Z",
    "url": "/matches/fc-volendam-vs-fc-emmen/1gcv7j#5832998",
    "home": "FC Volendam",
@@ -1043,7 +1043,7 @@
    "league": "Eerste Divisie"
   },
   "5832996": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-18T19:00:00.000Z",
    "url": "/matches/de-graafschap-vs-heracles/2rw062#5832996",
    "home": "De Graafschap",
@@ -1051,7 +1051,7 @@
    "league": "Eerste Divisie"
   },
   "5832995": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T19:00:00.000Z",
    "url": "/matches/almere-city-fc-vs-vitesse/19q976#5832995",
    "home": "Almere City FC",
@@ -1059,7 +1059,7 @@
    "league": "Eerste Divisie"
   },
   "5832997": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-18T19:00:00.000Z",
    "url": "/matches/fc-dordrecht-vs-fc-den-bosch/28q08m#5832997",
    "home": "FC Dordrecht",
@@ -1067,7 +1067,7 @@
    "league": "Eerste Divisie"
   },
   "5749793": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T11:30:00.000Z",
    "url": "/matches/fiorentina-vs-bologna/2spifh#5749793",
    "home": "Fiorentina",
@@ -1075,7 +1075,7 @@
    "league": "Serie A"
   },
   "5967218": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-18T19:30:00.000Z",
    "url": "/matches/cremonese-vs-hellas-verona/2l14kv#5967218",
    "home": "Hellas Verona",
@@ -1091,7 +1091,7 @@
    "league": "League One"
   },
   "5749796": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-18T19:45:00.000Z",
    "url": "/matches/inter-vs-lecce/2u5qhi#5749796",
    "home": "Lecce",
@@ -1099,7 +1099,7 @@
    "league": "Serie A"
   },
   "5832999": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-18T19:00:00.000Z",
    "url": "/matches/helmond-sport-vs-jong-az-alkmaar/30lz4m98#5832999",
    "home": "Helmond Sport",
@@ -1107,7 +1107,7 @@
    "league": "Eerste Divisie"
   },
   "5781840": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T17:45:00.000Z",
    "url": "/matches/fortuna-sittard-vs-sparta-rotterdam/1vb764#5781840",
    "home": "Fortuna Sittard",
@@ -1131,7 +1131,7 @@
    "league": "Super League"
   },
   "6112389": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-17T20:00:00.000Z",
    "url": "/matches/mjallby-vs-atalanta/2ajmz2#6112389",
    "home": "Atalanta",
@@ -1147,7 +1147,7 @@
    "league": "Serie A"
   },
   "5781846": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-18T19:00:00.000Z",
    "url": "/matches/telstar-vs-willem-ii/1ug1bb#5781846",
    "home": "Telstar",
@@ -1155,7 +1155,7 @@
    "league": "Eredivisie"
   },
   "5967211": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T14:00:00.000Z",
    "url": "/matches/carrarese-vs-avellino/1fyee9#5967211",
    "home": "Carrarese",
@@ -1171,7 +1171,7 @@
    "league": "Serie A"
   },
   "5833003": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T15:30:00.000Z",
    "url": "/matches/vvv-venlo-vs-jong-fc-utrecht/j5on4v3#5833003",
    "home": "VVV-Venlo",
@@ -1179,7 +1179,7 @@
    "league": "Eerste Divisie"
   },
   "5749797": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T14:00:00.000Z",
    "url": "/matches/sassuolo-vs-parma/2pn5k8#5749797",
    "home": "Sassuolo",
@@ -1187,7 +1187,7 @@
    "league": "Serie A"
   },
   "5749790": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T17:00:00.000Z",
    "url": "/matches/milan-vs-como/2whyl8#5749790",
    "home": "Milan",
@@ -1195,7 +1195,7 @@
    "league": "Serie A"
   },
   "5967214": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T14:00:00.000Z",
    "url": "/matches/juve-stabia-vs-mantova/2465ij#5967214",
    "home": "Juve Stabia",
@@ -1211,7 +1211,7 @@
    "league": "Eredivisie"
   },
   "5781848": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T15:30:00.000Z",
    "url": "/matches/excelsior-vs-az-alkmaar/3ggw05#5781848",
    "home": "Excelsior",
@@ -1219,7 +1219,7 @@
    "league": "Eredivisie"
   },
   "5781844": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T20:00:00.000Z",
    "url": "/matches/fc-utrecht-vs-sc-heerenveen/3cpmaw#5781844",
    "home": "FC Utrecht",
