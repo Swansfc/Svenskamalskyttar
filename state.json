@@ -634,14 +634,6 @@
   }
  },
  "matches": {
-  "6112412": {
-   "done": true,
-   "kickoff": "2026-12-17T20:00:00.000Z",
-   "url": "/matches/brann-vs-gent/2tfz41#6112412",
-   "home": "Gent",
-   "away": "Brann",
-   "league": "Conference League"
-  },
   "5765980": {
    "done": true,
    "kickoff": "2026-12-18T17:00:00.000Z",
@@ -649,22 +641,6 @@
    "home": "NK Istra 1961",
    "away": "Osijek",
    "league": "HNL"
-  },
-  "6112418": {
-   "done": true,
-   "kickoff": "2026-12-17T20:00:00.000Z",
-   "url": "/matches/pafos-fc-vs-heart-midlothian/16us0n#6112418",
-   "home": "Pafos FC",
-   "away": "Hearts",
-   "league": "Conference League"
-  },
-  "6112414": {
-   "done": true,
-   "kickoff": "2026-12-17T20:00:00.000Z",
-   "url": "/matches/panathinaikos-vs-brighton-hove-albion/3fy29q#6112414",
-   "home": "Panathinaikos",
-   "away": "Brighton",
-   "league": "Conference League"
   },
   "5811837": {
    "done": true,
@@ -890,14 +866,6 @@
    "away": "Dortmund",
    "league": "Bundesliga"
   },
-  "6112528": {
-   "done": true,
-   "kickoff": "2026-12-17T20:00:00.000Z",
-   "url": "/matches/jablonec-vs-iberia-1999/1ipms513#6112528",
-   "home": "Jablonec",
-   "away": "Iberia 1999",
-   "league": "Conference League"
-  },
   "5881261": {
    "done": true,
    "kickoff": "2026-12-19T14:30:00.000Z",
@@ -946,14 +914,6 @@
    "away": "Györi ETO",
    "league": "NB I"
   },
-  "6112530": {
-   "done": true,
-   "kickoff": "2026-12-17T20:00:00.000Z",
-   "url": "/matches/kups-vs-nordsjaelland/164hhd#6112530",
-   "home": "Nordsjælland",
-   "away": "KuPS",
-   "league": "Conference League"
-  },
   "5943325": {
    "done": true,
    "kickoff": "2026-12-19T18:00:00.000Z",
@@ -970,14 +930,6 @@
    "away": "Kaiserslautern",
    "league": "2. Bundesliga"
   },
-  "6112504": {
-   "done": true,
-   "kickoff": "2026-12-17T20:00:00.000Z",
-   "url": "/matches/fc-kobenhavn-vs-universitatea-craiova/1iupdmsm#6112504",
-   "home": "Universitatea Craiova",
-   "away": "FC København",
-   "league": "Conference League"
-  },
   "5943324": {
    "done": true,
    "kickoff": "2026-12-19T17:30:00.000Z",
@@ -993,14 +945,6 @@
    "home": "Niki Volou",
    "away": "Athens Kallithea FC",
    "league": "Super League 2"
-  },
-  "6112537": {
-   "done": true,
-   "kickoff": "2026-12-17T20:00:00.000Z",
-   "url": "/matches/agf-vs-inter-club-descaldes/2prff8#6112537",
-   "home": "Inter Club d'Escaldes",
-   "away": "AGF",
-   "league": "Conference League"
   },
   "6140305": {
    "done": true,
@@ -1130,14 +1074,6 @@
    "away": "Persija Jakarta",
    "league": "Super League"
   },
-  "6112389": {
-   "done": true,
-   "kickoff": "2026-12-17T20:00:00.000Z",
-   "url": "/matches/mjallby-vs-atalanta/2ajmz2#6112389",
-   "home": "Atalanta",
-   "away": "Mjällby",
-   "league": "Conference League"
-  },
   "5749792": {
    "done": true,
    "kickoff": "2026-12-20T19:45:00.000Z",
@@ -1225,6 +1161,38 @@
    "home": "FC Utrecht",
    "away": "SC Heerenveen",
    "league": "Eredivisie"
+  },
+  "6842731": {
+   "done": false,
+   "kickoff": "2026-12-23T15:00:00.000Z",
+   "url": "/matches/kalamata-vs-kifisia-fc/1j2uy5lh#6842731",
+   "home": "Kifisia FC",
+   "away": "Kalamata",
+   "league": "Cup"
+  },
+  "6842732": {
+   "done": false,
+   "kickoff": "2026-12-23T15:00:00.000Z",
+   "url": "/matches/ofi-crete-vs-asteras-tripolis/1smqide#6842732",
+   "home": "OFI Crete",
+   "away": "Asteras Tripolis",
+   "league": "Cup"
+  },
+  "6842730": {
+   "done": false,
+   "kickoff": "2026-12-23T13:00:00.000Z",
+   "url": "/matches/niki-volou-vs-aris-thessaloniki/1oh3v1#6842730",
+   "home": "Aris Thessaloniki",
+   "away": "Niki Volou",
+   "league": "Cup"
+  },
+  "6842733": {
+   "done": false,
+   "kickoff": "2026-12-23T17:00:00.000Z",
+   "url": "/matches/ae-larissa-vs-paok-thessaloniki/2bf4ox#6842733",
+   "home": "PAOK Thessaloniki",
+   "away": "AE Larissa",
+   "league": "Cup"
   }
  },
  "stats": {
@@ -1248,9 +1216,9 @@
    "total": 4,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 14,
+   "matches": 15,
    "goals": 3,
-   "xg": "2.85"
+   "xg": "2.94"
   },
   "1386775": {
    "total": 1,
@@ -1391,23 +1359,23 @@
    "total": 7,
    "league": "First Division A",
    "season": "2026/2027",
-   "matches": 14,
+   "matches": 15,
    "goals": 3,
-   "xg": "2.82"
+   "xg": "3.34"
   },
   "1355206": {
    "total": 4,
    "league": "First Division A",
    "season": "2026/2027",
-   "matches": 14,
+   "matches": 15,
    "goals": 3,
-   "xg": "1.66"
+   "xg": "1.83"
   },
   "1129082": {
    "total": 1,
    "league": "First Division A",
    "season": "2026/2027",
-   "matches": 7,
+   "matches": 8,
    "goals": 1,
    "xg": "0.10"
   },
@@ -1423,7 +1391,7 @@
    "total": 1,
    "league": "First Division A",
    "season": "2026/2027",
-   "matches": 13,
+   "matches": 14,
    "goals": 0,
    "xg": "0.74"
   },
@@ -1511,7 +1479,7 @@
    "total": 0,
    "league": "HNL",
    "season": "2026/2027",
-   "matches": 14,
+   "matches": 15,
    "goals": 0,
    "xg": null
   },
@@ -1532,18 +1500,18 @@
    "xg": null
   },
   "261597": {
-   "total": 4,
+   "total": 5,
    "league": "Cyprus League",
    "season": "2026/2027",
-   "matches": 13,
-   "goals": 2,
+   "matches": 14,
+   "goals": 3,
    "xg": null
   },
   "528409": {
-   "total": 0,
+   "total": 1,
    "league": "Cyprus League",
    "season": "2026/2027",
-   "matches": 13,
+   "matches": 14,
    "goals": 0,
    "xg": null
   },
@@ -1711,9 +1679,9 @@
    "total": 4,
    "league": "Bundesliga",
    "season": "2026/2027",
-   "matches": 9,
+   "matches": 10,
    "goals": 2,
-   "xg": "2.24"
+   "xg": "2.44"
   },
   "1717491": {
    "total": 0,
@@ -1743,9 +1711,9 @@
    "total": 1,
    "league": "Bundesliga",
    "season": "2026/2027",
-   "matches": 10,
+   "matches": 11,
    "goals": 1,
-   "xg": "0.61"
+   "xg": "0.79"
   },
   "531327": {
    "total": 1,
@@ -1967,7 +1935,7 @@
    "total": 2,
    "league": "Super League",
    "season": "2026/2027",
-   "matches": 8,
+   "matches": 9,
    "goals": 2,
    "xg": "0.69"
   },
@@ -1991,7 +1959,7 @@
    "total": 0,
    "league": "Super League",
    "season": "2026/2027",
-   "matches": 4,
+   "matches": 5,
    "goals": 0,
    "xg": "0.07"
   },
@@ -2279,7 +2247,7 @@
    "total": 1,
    "league": "Serie A",
    "season": "2026/2027",
-   "matches": 15,
+   "matches": 16,
    "goals": 1,
    "xg": "0.65"
   },
@@ -2297,7 +2265,7 @@
    "season": "2026/2027",
    "matches": 18,
    "goals": 2,
-   "xg": "1.69"
+   "xg": "1.71"
   },
   "822589": {
    "total": 1,
@@ -2361,13 +2329,13 @@
    "season": "2026/2027",
    "matches": 14,
    "goals": 0,
-   "xg": "1.27"
+   "xg": "1.28"
   },
   "1109476": {
    "total": 4,
    "league": "Eredivisie",
    "season": "2026/2027",
-   "matches": 14,
+   "matches": 15,
    "goals": 4,
    "xg": "2.13"
   },
@@ -2399,15 +2367,15 @@
    "total": 4,
    "league": "Eredivisie",
    "season": "2026/2027",
-   "matches": 16,
+   "matches": 17,
    "goals": 4,
-   "xg": "3.39"
+   "xg": "3.78"
   },
   "1693295": {
    "total": 0,
    "league": "Eredivisie",
    "season": "2026/2027",
-   "matches": 3,
+   "matches": 4,
    "goals": 0,
    "xg": null
   },
@@ -2433,7 +2401,7 @@
    "season": "2026/2027",
    "matches": 11,
    "goals": 0,
-   "xg": "1.19"
+   "xg": "1.20"
   },
   "1603365": {
    "total": 0,
