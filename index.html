@@ -2,34 +2,59 @@
 <html lang="sv">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Svenska Målskyttar</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f3f6fa;--ink:#0a2240;--soft:#52647d;--line:#d5deea;--blue:#005293;--yellow:#fecc02;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--bg:#081a30;--ink:#eef4fb;--soft:#9fb2cb;--line:#1d3656}}
+:root{--bg:#06142a;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.1);--ink:#f2f6fc;--soft:#9db0ca;--yellow:#fecc02;color-scheme:dark}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.45 Barlow,system-ui,sans-serif}
-header{background:var(--blue);color:#fff;border-bottom:8px solid var(--yellow);padding:32px 16px 20px}
-.wrap{max-width:640px;margin:0 auto}
-h1{font:800 clamp(44px,13vw,76px)/.92 "Barlow Condensed",sans-serif}
-header p{margin-top:8px}
-nav[hidden]{display:none}
-nav{display:flex;gap:8px;padding:16px 0}
-nav button{font:600 16px Barlow,sans-serif;background:none;color:var(--ink);border:2px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer}
-nav button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#0a2240}
-main{padding:0 16px 40px}
-h2{font:700 22px "Barlow Condensed",sans-serif;margin:20px 0 4px;color:var(--soft)}
-ul{list-style:none;padding:0}
-li{border-bottom:1px solid var(--line)}
-.card{display:block;width:100%;text-align:left;background:none;border:0;color:inherit;font:inherit;padding:12px 0;cursor:pointer}
-.name{display:block;font:700 26px/1.1 "Barlow Condensed",sans-serif}
-.card span{display:block}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.4 "Josefin Sans",system-ui,sans-serif;min-height:100vh}
+button,input{font:inherit;color:inherit}
+header{position:relative;overflow:hidden;padding:calc(36px + env(safe-area-inset-top)) 20px 26px;background:linear-gradient(160deg,#0b2d5c,#071a35 70%);border-bottom:3px solid var(--yellow)}
+header::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--yellow),var(--yellow)) 22% 0/22px 100% no-repeat,linear-gradient(var(--yellow),var(--yellow)) 0 56%/100% 22px no-repeat;opacity:.09}
+.wrap{position:relative;max-width:640px;margin:0 auto}
+h1{font:700 clamp(40px,12vw,62px)/1 "Josefin Sans",sans-serif}
+header p{margin-top:8px;color:var(--soft)}
+main{padding:20px 16px 48px}
+.bar{display:flex;gap:10px;align-items:center}
+.tabs{flex:1;display:flex;padding:4px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
+.tabs button{flex:1;padding:10px 8px;border:0;border-radius:99px;background:none;font-weight:600;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--yellow);color:#06142a}
+.icon{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;cursor:pointer}
+.icon[hidden]{display:none}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#box{position:relative;margin-top:12px}
+#box[hidden]{display:none}
+#q{width:100%;padding:13px 18px;border-radius:14px;border:1px solid var(--line);background:#0b2040;outline:0}
+#q:focus{border-color:var(--yellow)}
+#sug{position:absolute;left:0;right:0;z-index:5;list-style:none;padding:6px;margin-top:6px;border:1px solid var(--line);border-radius:14px;background:#0b2040}
+#sug:empty{display:none}
+#sug button{width:100%;text-align:left;background:none;border:0;padding:10px;border-radius:10px;cursor:pointer}
+#sug button:hover,#sug button:focus{background:rgba(255,255,255,.08)}
 small{display:block;color:var(--soft);font-size:14px}
-dl{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:4px 0 8px}
+.sub{display:flex;gap:8px;margin-top:14px}
+.sub button{padding:7px 16px;border:1px solid var(--line);border-radius:99px;background:none;cursor:pointer;font-weight:600}
+.sub button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#06142a}
+.chip{display:inline-flex;gap:8px;align-items:center;margin-top:16px;padding:8px 8px 8px 16px;border-radius:99px;background:var(--yellow);color:#06142a;font-weight:700;border:0}
+.chip span{width:24px;height:24px;border-radius:50%;background:rgba(0,0,0,.15);display:grid;place-items:center;line-height:1}
+h2{display:flex;gap:10px;align-items:center;margin:26px 0 12px;font:600 13px "Josefin Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+h2 svg{width:16px;height:16px}
+ul.list{list-style:none;padding:0;display:grid;gap:12px}
+.card{border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
+.top{display:block;width:100%;text-align:left;background:none;border:0;padding:16px;cursor:pointer}
+h3{font:700 23px/1.15 "Josefin Sans",sans-serif}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 8px}
+.pill{padding:4px 12px;border-radius:10px;font-weight:600;font-size:15px;background:rgba(255,255,255,.07)}
+.pill.g{background:rgba(254,204,2,.14);border:1px solid rgba(254,204,2,.5);color:var(--yellow)}
+.stats{padding:0 16px 16px;border-top:1px solid var(--line)}
+.stats small{margin:12px 0 10px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+dl div{padding:10px 6px;text-align:center;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03)}
 dt{color:var(--soft);font-size:14px}
-dd{font:800 32px "Barlow Condensed",sans-serif}
-.more{padding-bottom:12px}
+dd{font:700 28px "Josefin Sans",sans-serif}
+.more{display:block;margin:22px auto 0;padding:12px 26px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600}
+p.msg{margin-top:20px;color:var(--soft)}
 </style>
 </head>
 <body>
@@ -38,71 +63,99 @@ dd{font:800 32px "Barlow Condensed",sans-serif}
   <p>Svenska fotbollsspelares mål utomlands</p>
 </div></header>
 <main class="wrap">
-  <nav>
-    <button id="latest" aria-pressed="true">Senaste målen</button>
-    <button id="table" aria-pressed="false">Skytteligan</button>
-  </nav>
-  <nav id="sub" hidden>
+  <div class="bar">
+    <div class="tabs">
+      <button id="latest" aria-pressed="true">Senaste målen</button>
+      <button id="table" aria-pressed="false">Skytteligan</button>
+    </div>
+    <button class="icon" id="sb" aria-label="Sök spelare"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+  </div>
+  <div id="box" hidden>
+    <input id="q" type="search" placeholder="Sök spelare" autocomplete="off" aria-label="Sök spelare" aria-controls="sug">
+    <ul id="sug"></ul>
+  </div>
+  <div class="sub" id="sub" hidden>
     <button id="g" aria-pressed="true">Mål</button>
     <button id="x" aria-pressed="false">xG</button>
-  </nav>
-  <div id="out" aria-live="polite">Hämtar mål…</div>
+  </div>
+  <div id="out" aria-live="polite"><p class="msg">Hämtar mål…</p></div>
 </main>
 <script>
-let goals = null, stats = {}, view = "latest", metric = "g", open = null, players = [];
-const out = document.getElementById("out");
+let goals = null, state = {players: {}, stats: {}}, roster = [];
+let view = "latest", metric = "g", open = null, sel = null, days = 14;
+const $ = id => document.getElementById(id);
+const out = $("out");
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm = s => String(s).normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 const day = d => new Date(d).toLocaleDateString("sv-SE", {weekday:"long", day:"numeric", month:"long", timeZone:"Europe/Stockholm"});
 const num = v => v == null || v === "" || isNaN(v) ? "–" : Number(v).toFixed(2).replace(".", ",");
 const list = a => a.length > 1 ? a.slice(0, -1).join(", ") + " och " + a.at(-1) : a[0];
 const minute = g => g.minute ? g.minute + (g.added ? "+" + g.added : "") + "’" : "?";
+const cal = `<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>`;
 
 function season(id) {
-  const s = stats[id];
-  if (!s) return `<div class="more"><small>Ingen säsongsstatistik ännu.</small></div>`;
-  return `<div class="more"><small>${esc([s.league, s.season].filter(Boolean).join(" "))} (endast ligan)</small>
+  const s = state.stats[id];
+  if (!s) return `<div class="stats"><small>Ingen säsongsstatistik ännu.</small></div>`;
+  return `<div class="stats"><small>${esc([s.league, s.season].filter(Boolean).join(" "))} (endast ligan)</small>
     <dl><div><dt>Matcher</dt><dd>${esc(s.matches ?? "–")}</dd></div><div><dt>Mål</dt><dd>${esc(s.goals ?? "–")}</dd></div><div><dt>xG</dt><dd>${num(s.xg)}</dd></div></dl></div>`;
 }
 
-function row(key, id, name, lines) {
+function card(key, id, name, pills, lines) {
   const isOpen = open === key;
-  return `<li><button class="card" data-key="${esc(key)}" aria-expanded="${isOpen}"><span class="name">${esc(name)}</span>${lines}</button>${isOpen ? season(id) : ""}</li>`;
+  return `<li class="card"><button class="top" data-key="${esc(key)}" aria-expanded="${isOpen}"><h3>${esc(name)}</h3><div class="pills">${pills}</div>${lines}</button>${isOpen ? season(id) : ""}</li>`;
+}
+
+function latest() {
+  let rows = goals, html = "";
+  if (sel) {
+    const p = roster.find(p => p.id === sel);
+    rows = goals.filter(g => g.playerId === sel);
+    html += `<button class="chip" id="clear">${esc(p?.name)} <span aria-label="Rensa">×</span></button>`;
+    html += `<ul class="list" style="margin-top:14px"><li class="card"><div class="top"><h3>${esc(p?.name)}</h3><small>${esc(state.players[sel]?.team || "")}</small></div>${season(sel)}</li></ul>`;
+    if (!rows.length) return html + `<p class="msg">Inga mål insamlade ännu.</p>`;
+  } else {
+    const cutoff = Date.now() - days * 864e5;
+    rows = goals.filter(g => new Date(g.date).getTime() >= cutoff);
+  }
+  const matches = {};
+  for (const g of rows) (matches[g.matchId + "-" + g.playerId] ??= []).push(g);
+  const sorted = Object.entries(matches).sort((a, b) => b[1][0].date.localeCompare(a[1][0].date));
+  let last = "";
+  for (const [key, gs] of sorted) {
+    gs.sort((a, b) => (a.minute || 0) - (b.minute || 0) || (a.added || 0) - (b.added || 0));
+    const g = gs[0], d = day(g.date);
+    if (d !== last) { html += `${last ? "</ul>" : ""}<h2>${cal}${esc(d)}</h2><ul class="list">`; last = d; }
+    html += card(key, g.playerId, g.player,
+      `<span class="pill g">⚽ ${gs.length} mål (${esc(list(gs.map(minute)))})</span><span class="pill">xG ${num(g.xg)}</span>`,
+      `<div>${esc(g.home)} – ${esc(g.away)} ${esc(g.score)}</div><small>${esc(g.league)}${g.country ? " (" + esc(g.country) + ")" : ""}</small>`);
+  }
+  html += last ? "</ul>" : (sel ? "" : `<p class="msg">Inga mål de senaste ${days} dagarna.</p>`);
+  if (!sel) html += `<button class="more" id="older">Visa äldre mål</button>`;
+  return html;
+}
+
+function table() {
+  const field = metric === "g" ? "total" : "xg";
+  const top = roster.map(p => ({...p, v: Number(state.stats[p.id]?.[field] ?? NaN)}))
+    .filter(p => p.v > 0)
+    .sort((a, b) => b.v - a.v || a.name.localeCompare(b.name, "sv"));
+  const note = metric === "g" ? "Mål i klubblaget, säsongen 26/27" : "xG i ligan, säsongen 26/27";
+  if (!top.length) return `<p class="msg">Ingen statistik ännu. Kör workflowet med daglig.</p>`;
+  let rank = 0;
+  return `<h2>${esc(note)}</h2><ul class="list">` + top.map((p, i) => {
+    if (!i || p.v !== top[i - 1].v) rank = i + 1;
+    const value = metric === "g" ? p.v + " mål" : "xG " + num(p.v);
+    return card(p.id, p.id, rank + ". " + p.name, `<span class="pill g">${value}</span>`,
+      `<small>${esc(state.players[p.id]?.team || "")}</small>`);
+  }).join("") + "</ul>";
 }
 
 function render() {
+  $("sub").hidden = view !== "table";
+  $("sb").hidden = view !== "latest";
+  if (view !== "latest") $("box").hidden = true;
   if (!goals) return;
-  document.getElementById("sub").hidden = view !== "table";
-  if (view === "latest" && !goals.length) { out.textContent = "Inga mål insamlade än."; return; }
-  if (view === "latest") {
-    const matches = {};
-    for (const g of goals) (matches[g.matchId + "-" + g.playerId] ??= []).push(g);
-    const sorted = Object.entries(matches).sort((a, b) => b[1][0].date.localeCompare(a[1][0].date));
-    let html = "", last = "";
-    for (const [key, gs] of sorted.slice(0, 60)) {
-      gs.sort((a, b) => (a.minute || 0) - (b.minute || 0) || (a.added || 0) - (b.added || 0));
-      const g = gs[0], d = day(g.date);
-      if (d !== last) { html += `${last ? "</ul>" : ""}<h2>${esc(d)}</h2><ul>`; last = d; }
-      html += row(key, g.playerId, g.player,
-        `<span>${gs.length} mål (${esc(list(gs.map(minute)))})</span>
-         <small>xG ${num(g.xg)}</small>
-         <small>${esc(g.home)} – ${esc(g.away)} ${esc(g.score)}</small>
-         <small>${esc(g.league)}${g.country ? " (" + esc(g.country) + ")" : ""}</small>`);
-    }
-    out.innerHTML = html + "</ul>";
-  } else {
-    const field = metric === "g" ? "total" : "xg";
-    const top = players.map(p => ({...p, v: Number(stats[p.id]?.[field] ?? NaN)}))
-      .filter(p => p.v > 0)
-      .sort((a, b) => b.v - a.v || a.name.localeCompare(b.name, "sv"));
-    const note = metric === "g" ? "Mål i klubblaget, säsongen 26/27" : "xG i ligan, säsongen 26/27";
-    let rank = 0;
-    out.innerHTML = `<small>${note}</small>` + (top.length ? "<ul>" + top.map((p, i) => {
-      if (!i || p.v !== top[i - 1].v) rank = i + 1;
-      const value = metric === "g" ? p.v + " mål" : "xG " + num(p.v);
-      const info = metric === "g" ? "" : `<small>${esc(stats[p.id].league)}</small>`;
-      return row(p.id, p.id, rank + ". " + p.name, `<span>${value}</span>${info}`);
-    }).join("") + "</ul>" : "<p>Ingen statistik ännu. Kör workflowet med daglig.</p>");
-  }
+  out.innerHTML = view === "latest" ? latest() : table();
 }
 
 async function json(file) {
@@ -114,31 +167,52 @@ async function json(file) {
 async function load() {
   try {
     goals = await json("goals.json");
-    stats = (await json("state.json").catch(() => ({}))).stats || stats;
-    players = await json("players.json").catch(() => players);
+    state = await json("state.json").catch(() => state);
+    state.stats ??= {};
+    roster = await json("players.json").catch(() => roster);
     render();
   } catch (e) {
-    if (!goals) out.textContent = "Kunde inte läsa goals.json.";
+    if (!goals) out.innerHTML = `<p class="msg">Kunde inte läsa goals.json.</p>`;
   }
 }
 
+function suggest() {
+  const q = norm($("q").value.trim());
+  const hits = q ? roster.filter(p => norm(p.name).split(" ").some(w => w.startsWith(q)) || norm(p.name).startsWith(q)).slice(0, 8) : [];
+  $("sug").innerHTML = hits.map(p => `<li><button data-id="${esc(p.id)}">${esc(p.name)}<small>${esc(state.players[p.id]?.team || "")}</small></button></li>`).join("");
+}
+
+$("q").oninput = suggest;
+$("sug").onclick = e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  sel = b.dataset.id; open = null;
+  $("q").value = ""; $("sug").innerHTML = ""; $("box").hidden = true;
+  render();
+};
+$("sb").onclick = () => {
+  $("box").hidden = !$("box").hidden;
+  if (!$("box").hidden) $("q").focus();
+};
 out.onclick = e => {
-  const card = e.target.closest(".card");
-  if (!card) return;
-  open = open === card.dataset.key ? null : card.dataset.key;
+  if (e.target.closest("#clear")) { sel = null; render(); return; }
+  if (e.target.closest("#older")) { days += 14; render(); return; }
+  const c = e.target.closest(".top[data-key]");
+  if (!c) return;
+  open = open === c.dataset.key ? null : c.dataset.key;
   render();
 };
 for (const id of ["latest", "table"]) {
-  document.getElementById(id).onclick = () => {
+  $(id).onclick = () => {
     view = id; open = null;
-    for (const b of [latest, table]) b.setAttribute("aria-pressed", b.id === id);
+    for (const b of [$("latest"), $("table")]) b.setAttribute("aria-pressed", b.id === id);
     render();
   };
 }
 for (const id of ["g", "x"]) {
-  document.getElementById(id).onclick = () => {
+  $(id).onclick = () => {
     metric = id; open = null;
-    for (const b of document.querySelectorAll("#sub button")) b.setAttribute("aria-pressed", b.id === id);
+    for (const b of [$("g"), $("x")]) b.setAttribute("aria-pressed", b.id === id);
     render();
   };
 }
