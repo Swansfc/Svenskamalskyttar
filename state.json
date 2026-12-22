@@ -851,6 +851,130 @@
   "1845388": {
    "team": "FC Porto U19",
    "teamId": 607850
+  },
+  "614170": {
+   "team": "Universitatea Cluj",
+   "teamId": 89022
+  },
+  "560584": {
+   "team": "Al-Ettifaq",
+   "teamId": 101915
+  },
+  "931605": {
+   "team": "Celtic",
+   "teamId": 9925
+  },
+  "1366935": {
+   "team": "Motherwell",
+   "teamId": 9927
+  },
+  "1184206": {
+   "team": "Kilmarnock",
+   "teamId": 8597
+  },
+  "1818216": {
+   "team": "Bonnyrigg Rose",
+   "teamId": 183953
+  },
+  "1416594": {
+   "team": "Žilina",
+   "teamId": 6022
+  },
+  "1340909": {
+   "team": "Žilina",
+   "teamId": 6022
+  },
+  "1441362": {
+   "team": "Spartak Trnava",
+   "teamId": 4662
+  },
+  "1658825": {
+   "team": "IFK Värnamo",
+   "teamId": 6181
+  },
+  "1272740": {
+   "team": "Celta Vigo",
+   "teamId": 9910
+  },
+  "1315475": {
+   "team": "Barcelona",
+   "teamId": 8634
+  },
+  "801120": {
+   "team": "Málaga",
+   "teamId": 9864
+  },
+  "497662": {
+   "team": "Celta Vigo",
+   "teamId": 9910
+  },
+  "855641": {
+   "team": "Juventud Torremolinos CF",
+   "teamId": 371716
+  },
+  "737061": {
+   "team": "Servette",
+   "teamId": 9777
+  },
+  "1612762": {
+   "team": "Lugano",
+   "teamId": 7896
+  },
+  "1338075": {
+   "team": "Basel",
+   "teamId": 9931
+  },
+  "1368642": {
+   "team": "Lausanne",
+   "teamId": 7730
+  },
+  "919515": {
+   "team": "Thun",
+   "teamId": 10191
+  },
+  "1104342": {
+   "team": "Thun",
+   "teamId": 10191
+  },
+  "1284496": {
+   "team": "Samsunspor",
+   "teamId": 9750
+  },
+  "1505429": {
+   "team": "Kasımpaşa",
+   "teamId": 4685
+  },
+  "1380079": {
+   "team": "Soma Spor Dernegi",
+   "teamId": 1075468
+  },
+  "883731": {
+   "team": "Sarasota Paradise",
+   "teamId": 1448561
+  },
+  "482204": {
+   "team": "Chicago Fire FC",
+   "teamId": 6397
+  },
+  "885504": {
+   "team": "San Diego FC",
+   "teamId": 1701119
+  },
+  "946703": {
+   "team": "FC Dallas",
+   "teamId": 6399
+  },
+  "171980": {
+   "team": "Red Bull New York",
+   "teamId": 6514
+  },
+  "619365": {
+   "team": "Austin FC",
+   "teamId": 1218886
+  },
+  "1351566": {
+   "team": "Swansea City",
+   "teamId": 10003
   }
  },
  "matches": {
@@ -868,14 +992,6 @@
    "url": "/matches/leeds-united-vs-fulham/2s5tto#5795570",
    "home": "Leeds",
    "away": "Fulham",
-   "league": "Premier League"
-  },
-  "5795567": {
-   "done": true,
-   "kickoff": "2026-12-19T12:30:00.000Z",
-   "url": "/matches/brentford-vs-newcastle-united/3dgf4m#5795567",
-   "home": "Brentford",
-   "away": "Newcastle",
    "league": "Premier League"
   },
   "5837320": {
@@ -902,14 +1018,6 @@
    "away": "Stoke",
    "league": "Championship"
   },
-  "5837014": {
-   "done": true,
-   "kickoff": "2026-12-19T12:30:00.000Z",
-   "url": "/matches/preston-north-end-vs-swansea-city/2sy5pw#5837014",
-   "home": "Swansea",
-   "away": "Preston",
-   "league": "Championship"
-  },
   "5795572": {
    "done": true,
    "kickoff": "2026-12-19T15:00:00.000Z",
@@ -917,14 +1025,6 @@
    "home": "Man City",
    "away": "Hull",
    "league": "Premier League"
-  },
-  "5837007": {
-   "done": true,
-   "kickoff": "2026-12-19T12:30:00.000Z",
-   "url": "/matches/cardiff-city-vs-bristol-city/2bqm9d#5837007",
-   "home": "Bristol City",
-   "away": "Cardiff",
-   "league": "Championship"
   },
   "5795571": {
    "done": true,
@@ -1118,14 +1218,6 @@
    "away": "PAOK Thessaloniki",
    "league": "Super League"
   },
-  "6140303": {
-   "done": true,
-   "kickoff": "2026-12-19T13:00:00.000Z",
-   "url": "/matches/niki-volou-vs-athens-kallithea-fc/1m979d#6140303",
-   "home": "Niki Volou",
-   "away": "Athens Kallithea FC",
-   "league": "Super League 2"
-  },
   "6140305": {
    "done": true,
    "kickoff": "2026-12-20T12:45:00.000Z",
@@ -1206,14 +1298,6 @@
    "away": "Napoli",
    "league": "Serie A"
   },
-  "5967211": {
-   "done": true,
-   "kickoff": "2026-12-19T14:00:00.000Z",
-   "url": "/matches/carrarese-vs-avellino/1fyee9#5967211",
-   "home": "Carrarese",
-   "away": "Avellino",
-   "league": "Serie B"
-  },
   "5749795": {
    "done": true,
    "kickoff": "2026-12-20T17:00:00.000Z",
@@ -1230,14 +1314,6 @@
    "away": "Jong FC Utrecht",
    "league": "Eerste Divisie"
   },
-  "5749797": {
-   "done": true,
-   "kickoff": "2026-12-19T14:00:00.000Z",
-   "url": "/matches/sassuolo-vs-parma/2pn5k8#5749797",
-   "home": "Sassuolo",
-   "away": "Parma",
-   "league": "Serie A"
-  },
   "5749790": {
    "done": true,
    "kickoff": "2026-12-19T17:00:00.000Z",
@@ -1245,14 +1321,6 @@
    "home": "Milan",
    "away": "Como",
    "league": "Serie A"
-  },
-  "5967214": {
-   "done": true,
-   "kickoff": "2026-12-19T14:00:00.000Z",
-   "url": "/matches/juve-stabia-vs-mantova/2465ij#5967214",
-   "home": "Juve Stabia",
-   "away": "Mantova",
-   "league": "Serie B"
   },
   "5781842": {
    "done": true,
@@ -1326,14 +1394,6 @@
    "away": "Benfica",
    "league": "Liga Portugal"
   },
-  "1000019227": {
-   "done": false,
-   "kickoff": "2026-12-19T14:00:00.000Z",
-   "url": "/matches/crystal-palace-u21-vs-brentford-u21/1yf2fwnw1#1000019227",
-   "home": "Brentford U21",
-   "away": "Crystal Palace U21",
-   "league": "Premier League 2"
-  },
   "5887709": {
    "done": false,
    "kickoff": "2026-12-20T18:00:00.000Z",
@@ -1381,6 +1441,126 @@
    "home": "HamKam",
    "away": "Kongsvinger",
    "league": "Eliteserien Qualification"
+  },
+  "5883783": {
+   "done": false,
+   "kickoff": "2026-12-19T17:45:00.000Z",
+   "url": "/matches/real-jaen-vs-juventud-torremolinos-cf/x30h4xt#5883783",
+   "home": "Real Jaén",
+   "away": "Juventud Torremolinos CF",
+   "league": "Primera Federación"
+  },
+  "5904847": {
+   "done": false,
+   "kickoff": "2026-12-20T13:00:00.000Z",
+   "url": "/matches/gaziantep-fk-vs-samsunspor/1kyfjm#5904847",
+   "home": "Samsunspor",
+   "away": "Gaziantep FK",
+   "league": "Süper Lig"
+  },
+  "6844222": {
+   "done": false,
+   "kickoff": "2026-12-23T12:00:00.000Z",
+   "url": "/matches/sivasspor-vs-samsunspor/24d0em#6844222",
+   "home": "Sivasspor",
+   "away": "Samsunspor",
+   "league": "Cup Qualification"
+  },
+  "5804325": {
+   "done": false,
+   "kickoff": "2026-12-20T15:30:00.000Z",
+   "url": "/matches/servette-vs-young-boys/3apu7m#5804325",
+   "home": "Servette",
+   "away": "Young Boys",
+   "league": "Super League"
+  },
+  "5804324": {
+   "done": false,
+   "kickoff": "2026-12-19T17:00:00.000Z",
+   "url": "/matches/lausanne-vs-st-gallen/2nls8i#5804324",
+   "home": "Lausanne",
+   "away": "St. Gallen",
+   "league": "Super League"
+  },
+  "6844216": {
+   "done": false,
+   "kickoff": "2026-12-22T13:30:00.000Z",
+   "url": "/matches/kasmpasa-vs-malatya-yesilyurt-belediyespor/7mholfw5#6844216",
+   "home": "Kasımpaşa",
+   "away": "Malatya Yesilyurt Belediyespor",
+   "league": "Cup Qualification"
+  },
+  "5868178": {
+   "done": false,
+   "kickoff": "2026-12-20T13:00:00.000Z",
+   "url": "/matches/rayo-vallecano-vs-malaga/2qzhrr#5868178",
+   "home": "Rayo Vallecano",
+   "away": "Málaga",
+   "league": "LaLiga"
+  },
+  "5868173": {
+   "done": false,
+   "kickoff": "2026-12-20T15:15:00.000Z",
+   "url": "/matches/atletico-madrid-vs-celta-vigo/38wlu2#5868173",
+   "home": "Celta Vigo",
+   "away": "Atlético Madrid",
+   "league": "LaLiga"
+  },
+  "5794006": {
+   "done": false,
+   "kickoff": "2026-12-20T12:00:00.000Z",
+   "url": "/matches/aberdeen-vs-celtic/2swm24#5794006",
+   "home": "Aberdeen",
+   "away": "Celtic",
+   "league": "Premiership"
+  },
+  "5794009": {
+   "done": false,
+   "kickoff": "2026-12-19T15:00:00.000Z",
+   "url": "/matches/dundee-fc-vs-motherwell/2qqif1#5794009",
+   "home": "Motherwell",
+   "away": "Dundee FC",
+   "league": "Premiership"
+  },
+  "5804327": {
+   "done": false,
+   "kickoff": "2026-12-20T13:00:00.000Z",
+   "url": "/matches/lugano-vs-fc-vaduz/2lhfrw#5804327",
+   "home": "FC Vaduz",
+   "away": "Lugano",
+   "league": "Super League"
+  },
+  "5794007": {
+   "done": false,
+   "kickoff": "2026-12-19T15:00:00.000Z",
+   "url": "/matches/kilmarnock-vs-dundee-united/2ua3su#5794007",
+   "home": "Dundee United",
+   "away": "Kilmarnock",
+   "league": "Premiership"
+  },
+  "5853591": {
+   "done": false,
+   "kickoff": "2026-12-20T15:00:00.000Z",
+   "url": "/matches/universitatea-cluj-vs-uta-arad/2w8xz9wl#5853591",
+   "home": "UTA Arad",
+   "away": "Universitatea Cluj",
+   "league": "Superliga"
+  },
+  "5868175": {
+   "done": false,
+   "kickoff": "2026-12-19T20:00:00.000Z",
+   "url": "/matches/real-sociedad-vs-barcelona/2g0lhd#5868175",
+   "home": "Barcelona",
+   "away": "Real Sociedad",
+   "league": "LaLiga"
+  },
+  "5804326": {
+   "done": false,
+   "kickoff": "2026-12-20T15:30:00.000Z",
+   "url": "/matches/sion-vs-thun/3fj7ei#5804326",
+   "home": "Thun",
+   "away": "Sion",
+   "league": "Super League"
   }
  },
  "stats": {
@@ -3086,6 +3266,254 @@
    "matches": null,
    "goals": null,
    "xg": null
+  },
+  "614170": {
+   "total": 7,
+   "league": "Superliga",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 6,
+   "xg": null
+  },
+  "560584": {
+   "total": 1,
+   "league": "Saudi Pro League",
+   "season": "2026/2027",
+   "matches": 9,
+   "goals": 1,
+   "xg": null
+  },
+  "931605": {
+   "total": 8,
+   "league": "Premiership",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 6,
+   "xg": "7.67"
+  },
+  "1366935": {
+   "total": 1,
+   "league": "Premiership",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 1,
+   "xg": "0.92"
+  },
+  "1184206": {
+   "total": 0,
+   "league": "Premiership",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 0,
+   "xg": "0.83"
+  },
+  "1818216": {
+   "total": 1,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": null
+  },
+  "1416594": {
+   "total": 3,
+   "league": "1. Liga",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 3,
+   "xg": null
+  },
+  "1340909": {
+   "total": 0,
+   "league": "1. Liga",
+   "season": "2026/2027",
+   "matches": 7,
+   "goals": 0,
+   "xg": null
+  },
+  "1441362": {
+   "total": 3,
+   "league": "1. Liga",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 1,
+   "xg": null
+  },
+  "1658825": {
+   "total": 0,
+   "league": "Superettan",
+   "season": "2026",
+   "matches": 10,
+   "goals": 0,
+   "xg": null
+  },
+  "1272740": {
+   "total": 3,
+   "league": "LaLiga",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 1,
+   "xg": "1.65"
+  },
+  "1315475": {
+   "total": null,
+   "league": "LaLiga",
+   "season": "2025/2026",
+   "matches": 21,
+   "goals": 1,
+   "xg": "1.42"
+  },
+  "801120": {
+   "total": 1,
+   "league": "LaLiga",
+   "season": "2026/2027",
+   "matches": 7,
+   "goals": 1,
+   "xg": "0.14"
+  },
+  "497662": {
+   "total": 1,
+   "league": "LaLiga",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 1,
+   "xg": "0.30"
+  },
+  "855641": {
+   "total": 1,
+   "league": "Primera Federación",
+   "season": "2026/2027",
+   "matches": 17,
+   "goals": 1,
+   "xg": null
+  },
+  "737061": {
+   "total": 2,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 1,
+   "xg": "2.19"
+  },
+  "1612762": {
+   "total": 5,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 3,
+   "xg": "1.68"
+  },
+  "1338075": {
+   "total": 1,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 17,
+   "goals": 0,
+   "xg": "0.38"
+  },
+  "1368642": {
+   "total": 0,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 0,
+   "xg": "0.02"
+  },
+  "919515": {
+   "total": 4,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 1,
+   "xg": "1.69"
+  },
+  "1104342": {
+   "total": 0,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 0,
+   "xg": "0.50"
+  },
+  "1284496": {
+   "total": 1,
+   "league": "Süper Lig",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 1,
+   "xg": "0.28"
+  },
+  "1505429": {
+   "total": 1,
+   "league": "Süper Lig",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 1,
+   "xg": "0.55"
+  },
+  "1380079": {
+   "total": 7,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": null
+  },
+  "883731": {
+   "total": 0,
+   "league": "USL League One",
+   "season": "2026",
+   "matches": 22,
+   "goals": 0,
+   "xg": null
+  },
+  "482204": {
+   "total": 3,
+   "league": "Major League Soccer",
+   "season": "2026",
+   "matches": 31,
+   "goals": 2,
+   "xg": "2.12"
+  },
+  "885504": {
+   "total": 1,
+   "league": "Major League Soccer",
+   "season": "2026",
+   "matches": 29,
+   "goals": 1,
+   "xg": "0.82"
+  },
+  "946703": {
+   "total": 1,
+   "league": "Major League Soccer",
+   "season": "2026",
+   "matches": 34,
+   "goals": 1,
+   "xg": "1.21"
+  },
+  "171980": {
+   "total": 5,
+   "league": "Major League Soccer",
+   "season": "2026",
+   "matches": 31,
+   "goals": 4,
+   "xg": "7.91"
+  },
+  "619365": {
+   "total": 0,
+   "league": "Major League Soccer",
+   "season": "2026",
+   "matches": 29,
+   "goals": 0,
+   "xg": "0.38"
+  },
+  "1351566": {
+   "total": 1,
+   "league": "Championship",
+   "season": "2026/2027",
+   "matches": 22,
+   "goals": 1,
+   "xg": "1.57"
   }
  }
 }
