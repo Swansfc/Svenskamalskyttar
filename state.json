@@ -1283,7 +1283,7 @@
    "league": "Eredivisie"
   },
   "6011968": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-22T12:00:00.000Z",
    "url": "/matches/persija-jakarta-vs-persijap-jepara/p2m09er#6011968",
    "home": "Persijap Jepara",
@@ -1387,7 +1387,7 @@
    "league": "Liga Portugal"
   },
   "5887714": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-21T18:45:00.000Z",
    "url": "/matches/rio-ave-vs-benfica/2kcx47#5887714",
    "home": "Rio Ave",
@@ -1395,7 +1395,7 @@
    "league": "Liga Portugal"
   },
   "5887709": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T18:00:00.000Z",
    "url": "/matches/maritimo-vs-estrela-da-amadora/7i67e61e#5887709",
    "home": "Estrela da Amadora",
@@ -1403,7 +1403,7 @@
    "league": "Liga Portugal"
   },
   "5948228": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T15:00:00.000Z",
    "url": "/matches/eastbourne-borough-vs-wingate-finchley/i5yqunm#5948228",
    "home": "Eastbourne Borough",
@@ -1411,7 +1411,7 @@
    "league": "Isthmian Premier Division"
   },
   "5887715": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T20:30:00.000Z",
    "url": "/matches/santa-clara-vs-vitoria-de-guimaraes/qdf0q#5887715",
    "home": "Santa Clara",
@@ -1419,7 +1419,7 @@
    "league": "Liga Portugal"
   },
   "5888146": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T14:00:00.000Z",
    "url": "/matches/farense-vs-leixoes/19yq6a#5888146",
    "home": "Leixões",
@@ -1427,7 +1427,7 @@
    "league": "Liga Portugal 2"
   },
   "5837017": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T15:00:00.000Z",
    "url": "/matches/wrexham-vs-queens-park-rangers/3b8ozg#5837017",
    "home": "Wrexham",
@@ -1435,7 +1435,7 @@
    "league": "Championship"
   },
   "6893645": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-21T17:00:00.000Z",
    "url": "/matches/kongsvinger-vs-hamarkameratene/2ab2ry#6893645",
    "home": "HamKam",
@@ -1443,7 +1443,7 @@
    "league": "Eliteserien Qualification"
   },
   "5883783": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T17:45:00.000Z",
    "url": "/matches/real-jaen-vs-juventud-torremolinos-cf/x30h4xt#5883783",
    "home": "Real Jaén",
@@ -1451,7 +1451,7 @@
    "league": "Primera Federación"
   },
   "5904847": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T13:00:00.000Z",
    "url": "/matches/gaziantep-fk-vs-samsunspor/1kyfjm#5904847",
    "home": "Samsunspor",
@@ -1467,7 +1467,7 @@
    "league": "Cup Qualification"
   },
   "5804325": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T15:30:00.000Z",
    "url": "/matches/servette-vs-young-boys/3apu7m#5804325",
    "home": "Servette",
@@ -1475,7 +1475,7 @@
    "league": "Super League"
   },
   "5804324": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T17:00:00.000Z",
    "url": "/matches/lausanne-vs-st-gallen/2nls8i#5804324",
    "home": "Lausanne",
@@ -1483,7 +1483,7 @@
    "league": "Super League"
   },
   "6844216": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-22T13:30:00.000Z",
    "url": "/matches/kasmpasa-vs-malatya-yesilyurt-belediyespor/7mholfw5#6844216",
    "home": "Kasımpaşa",
@@ -1491,7 +1491,7 @@
    "league": "Cup Qualification"
   },
   "5868178": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T13:00:00.000Z",
    "url": "/matches/rayo-vallecano-vs-malaga/2qzhrr#5868178",
    "home": "Rayo Vallecano",
@@ -1499,7 +1499,7 @@
    "league": "LaLiga"
   },
   "5868173": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T15:15:00.000Z",
    "url": "/matches/atletico-madrid-vs-celta-vigo/38wlu2#5868173",
    "home": "Celta Vigo",
@@ -1507,7 +1507,7 @@
    "league": "LaLiga"
   },
   "5794006": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T12:00:00.000Z",
    "url": "/matches/aberdeen-vs-celtic/2swm24#5794006",
    "home": "Aberdeen",
@@ -1515,7 +1515,7 @@
    "league": "Premiership"
   },
   "5794009": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T15:00:00.000Z",
    "url": "/matches/dundee-fc-vs-motherwell/2qqif1#5794009",
    "home": "Motherwell",
@@ -1523,7 +1523,7 @@
    "league": "Premiership"
   },
   "5804327": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T13:00:00.000Z",
    "url": "/matches/lugano-vs-fc-vaduz/2lhfrw#5804327",
    "home": "FC Vaduz",
@@ -1531,7 +1531,7 @@
    "league": "Super League"
   },
   "5794007": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T15:00:00.000Z",
    "url": "/matches/kilmarnock-vs-dundee-united/2ua3su#5794007",
    "home": "Dundee United",
@@ -1539,7 +1539,7 @@
    "league": "Premiership"
   },
   "5853591": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T15:00:00.000Z",
    "url": "/matches/universitatea-cluj-vs-uta-arad/2w8xz9wl#5853591",
    "home": "UTA Arad",
@@ -1547,7 +1547,7 @@
    "league": "Superliga"
   },
   "5868175": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-19T20:00:00.000Z",
    "url": "/matches/real-sociedad-vs-barcelona/2g0lhd#5868175",
    "home": "Barcelona",
@@ -1555,7 +1555,7 @@
    "league": "LaLiga"
   },
   "5804326": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-20T15:30:00.000Z",
    "url": "/matches/sion-vs-thun/3fj7ei#5804326",
    "home": "Thun",
@@ -2575,8 +2575,8 @@
    "total": 12,
    "league": "Super League",
    "season": "2026/2027",
-   "matches": 14,
-   "goals": 11,
+   "matches": 15,
+   "goals": 12,
    "xg": null
   },
   "939780": {
