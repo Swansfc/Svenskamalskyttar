@@ -1187,7 +1187,7 @@
    "league": "Cup"
   },
   "6842730": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-23T13:00:00.000Z",
    "url": "/matches/niki-volou-vs-aris-thessaloniki/1oh3v1#6842730",
    "home": "Aris Thessaloniki",
@@ -1259,7 +1259,7 @@
    "league": "Süper Lig"
   },
   "6844222": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-23T12:00:00.000Z",
    "url": "/matches/sivasspor-vs-samsunspor/24d0em#6844222",
    "home": "Sivasspor",
