@@ -1171,7 +1171,7 @@
    "league": "Eredivisie"
   },
   "6842731": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-23T15:00:00.000Z",
    "url": "/matches/kalamata-vs-kifisia-fc/1j2uy5lh#6842731",
    "home": "Kifisia FC",
@@ -1179,7 +1179,7 @@
    "league": "Cup"
   },
   "6842732": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-23T15:00:00.000Z",
    "url": "/matches/ofi-crete-vs-asteras-tripolis/1smqide#6842732",
    "home": "OFI Crete",
@@ -1195,7 +1195,7 @@
    "league": "Cup"
   },
   "6842733": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-23T17:00:00.000Z",
    "url": "/matches/ae-larissa-vs-paok-thessaloniki/2bf4ox#6842733",
    "home": "PAOK Thessaloniki",
