@@ -978,86 +978,6 @@
   }
  },
  "matches": {
-  "5811837": {
-   "done": true,
-   "kickoff": "2026-12-19T15:00:00.000Z",
-   "url": "/matches/kv-mechelen-vs-sk-beveren/2ata4g#5811837",
-   "home": "SK Beveren",
-   "away": "KV Mechelen",
-   "league": "First Division A"
-  },
-  "5795570": {
-   "done": true,
-   "kickoff": "2026-12-19T15:00:00.000Z",
-   "url": "/matches/leeds-united-vs-fulham/2s5tto#5795570",
-   "home": "Leeds",
-   "away": "Fulham",
-   "league": "Premier League"
-  },
-  "5837320": {
-   "done": true,
-   "kickoff": "2026-12-19T15:00:00.000Z",
-   "url": "/matches/leyton-orient-vs-notts-county/2qaiui#5837320",
-   "home": "Leyton Orient",
-   "away": "Notts County",
-   "league": "League One"
-  },
-  "5837009": {
-   "done": true,
-   "kickoff": "2026-12-19T15:00:00.000Z",
-   "url": "/matches/lincoln-city-vs-derby-county/2uzxwi#5837009",
-   "home": "Derby",
-   "away": "Lincoln",
-   "league": "Championship"
-  },
-  "5837008": {
-   "done": true,
-   "kickoff": "2026-12-19T15:00:00.000Z",
-   "url": "/matches/burnley-vs-stoke-city/2smptk#5837008",
-   "home": "Burnley",
-   "away": "Stoke",
-   "league": "Championship"
-  },
-  "5795572": {
-   "done": true,
-   "kickoff": "2026-12-19T15:00:00.000Z",
-   "url": "/matches/manchester-city-vs-hull-city/2fahgx#5795572",
-   "home": "Man City",
-   "away": "Hull",
-   "league": "Premier League"
-  },
-  "5795571": {
-   "done": true,
-   "kickoff": "2026-12-19T17:30:00.000Z",
-   "url": "/matches/tottenham-hotspur-vs-liverpool/2gg3ek#5795571",
-   "home": "Liverpool",
-   "away": "Tottenham",
-   "league": "Premier League"
-  },
-  "5811840": {
-   "done": true,
-   "kickoff": "2026-12-19T19:45:00.000Z",
-   "url": "/matches/lommel-vs-raal-la-louviere/9l2ekpyi#5811840",
-   "home": "Lommel",
-   "away": "RAAL La Louvière",
-   "league": "First Division A"
-  },
-  "1000015538": {
-   "done": true,
-   "kickoff": "2026-12-19T19:00:00.000Z",
-   "url": "/matches/francs-borains-vs-club-brugge-nxt/aags2cpf#1000015538",
-   "home": "Club Brugge NXT",
-   "away": "Francs Borains",
-   "league": "First Division B"
-  },
-  "5975486": {
-   "done": true,
-   "kickoff": "2026-12-19T17:00:00.000Z",
-   "url": "/matches/anorthosis-vs-apollon-limassol/1of9pk#5975486",
-   "home": "Anorthosis",
-   "away": "Apollon Limassol",
-   "league": "Cyprus League"
-  },
   "5811844": {
    "done": true,
    "kickoff": "2026-12-20T18:15:00.000Z",
@@ -1138,36 +1058,12 @@
    "away": "Kortrijk",
    "league": "First Division A"
   },
-  "5865528": {
-   "done": true,
-   "kickoff": "2026-12-19T17:30:00.000Z",
-   "url": "/matches/ujpest-vs-ferencvaros/26rgqz#5865528",
-   "home": "Újpest",
-   "away": "Ferencváros",
-   "league": "NB I"
-  },
   "5881267": {
    "done": true,
    "kickoff": "2026-12-20T18:30:00.000Z",
    "url": "/matches/borussia-monchengladbach-vs-schalke-04/3at9ih#5881267",
    "home": "Schalke 04",
    "away": "M'gladbach",
-   "league": "Bundesliga"
-  },
-  "5881266": {
-   "done": true,
-   "kickoff": "2026-12-19T17:30:00.000Z",
-   "url": "/matches/borussia-dortmund-vs-rb-leipzig/85331u9#5881266",
-   "home": "RB Leipzig",
-   "away": "Dortmund",
-   "league": "Bundesliga"
-  },
-  "5881261": {
-   "done": true,
-   "kickoff": "2026-12-19T14:30:00.000Z",
-   "url": "/matches/bayer-leverkusen-vs-eintracht-frankfurt/2obzwc#5881261",
-   "home": "Leverkusen",
-   "away": "Frankfurt",
    "league": "Bundesliga"
   },
   "5943327": {
@@ -1194,14 +1090,6 @@
    "away": "Györi ETO",
    "league": "NB I"
   },
-  "5943325": {
-   "done": true,
-   "kickoff": "2026-12-19T18:00:00.000Z",
-   "url": "/matches/atromitos-vs-kifisia-fc/1l14um4c#5943325",
-   "home": "Kifisia FC",
-   "away": "Atromitos",
-   "league": "Super League"
-  },
   "5881765": {
    "done": true,
    "kickoff": "2026-12-20T12:30:00.000Z",
@@ -1209,14 +1097,6 @@
    "home": "Hannover 96",
    "away": "Kaiserslautern",
    "league": "2. Bundesliga"
-  },
-  "5943324": {
-   "done": true,
-   "kickoff": "2026-12-19T17:30:00.000Z",
-   "url": "/matches/paok-thessaloniki-vs-asteras-tripolis/1twhyw0#5943324",
-   "home": "Asteras Tripolis",
-   "away": "PAOK Thessaloniki",
-   "league": "Super League"
   },
   "6140305": {
    "done": true,
@@ -1242,22 +1122,6 @@
    "away": "Fulham U21",
    "league": "Premier League 2"
   },
-  "5832995": {
-   "done": true,
-   "kickoff": "2026-12-19T19:00:00.000Z",
-   "url": "/matches/almere-city-fc-vs-vitesse/19q976#5832995",
-   "home": "Almere City FC",
-   "away": "Vitesse",
-   "league": "Eerste Divisie"
-  },
-  "5749793": {
-   "done": true,
-   "kickoff": "2026-12-20T11:30:00.000Z",
-   "url": "/matches/fiorentina-vs-bologna/2spifh#5749793",
-   "home": "Fiorentina",
-   "away": "Bologna",
-   "league": "Serie A"
-  },
   "5837177": {
    "done": true,
    "kickoff": "2026-12-22T19:45:00.000Z",
@@ -1265,14 +1129,6 @@
    "home": "Mansfield",
    "away": "Leyton Orient",
    "league": "League One"
-  },
-  "5781840": {
-   "done": true,
-   "kickoff": "2026-12-19T17:45:00.000Z",
-   "url": "/matches/fortuna-sittard-vs-sparta-rotterdam/1vb764#5781840",
-   "home": "Fortuna Sittard",
-   "away": "Sparta Rotterdam",
-   "league": "Eredivisie"
   },
   "5781841": {
    "done": true,
@@ -1306,44 +1162,12 @@
    "away": "Udinese",
    "league": "Serie A"
   },
-  "5833003": {
-   "done": true,
-   "kickoff": "2026-12-19T15:30:00.000Z",
-   "url": "/matches/vvv-venlo-vs-jong-fc-utrecht/j5on4v3#5833003",
-   "home": "VVV-Venlo",
-   "away": "Jong FC Utrecht",
-   "league": "Eerste Divisie"
-  },
-  "5749790": {
-   "done": true,
-   "kickoff": "2026-12-19T17:00:00.000Z",
-   "url": "/matches/milan-vs-como/2whyl8#5749790",
-   "home": "Milan",
-   "away": "Como",
-   "league": "Serie A"
-  },
   "5781842": {
    "done": true,
    "kickoff": "2026-12-20T13:30:00.000Z",
    "url": "/matches/cambuur-vs-fc-groningen/28okiz#5781842",
    "home": "Cambuur",
    "away": "FC Groningen",
-   "league": "Eredivisie"
-  },
-  "5781848": {
-   "done": true,
-   "kickoff": "2026-12-19T15:30:00.000Z",
-   "url": "/matches/excelsior-vs-az-alkmaar/3ggw05#5781848",
-   "home": "Excelsior",
-   "away": "AZ Alkmaar",
-   "league": "Eredivisie"
-  },
-  "5781844": {
-   "done": true,
-   "kickoff": "2026-12-19T20:00:00.000Z",
-   "url": "/matches/fc-utrecht-vs-sc-heerenveen/3cpmaw#5781844",
-   "home": "FC Utrecht",
-   "away": "SC Heerenveen",
    "league": "Eredivisie"
   },
   "6842731": {
@@ -1402,14 +1226,6 @@
    "away": "Marítimo",
    "league": "Liga Portugal"
   },
-  "5948228": {
-   "done": true,
-   "kickoff": "2026-12-19T15:00:00.000Z",
-   "url": "/matches/eastbourne-borough-vs-wingate-finchley/i5yqunm#5948228",
-   "home": "Eastbourne Borough",
-   "away": "Wingate & Finchley",
-   "league": "Isthmian Premier Division"
-  },
   "5887715": {
    "done": true,
    "kickoff": "2026-12-20T20:30:00.000Z",
@@ -1426,14 +1242,6 @@
    "away": "Farense",
    "league": "Liga Portugal 2"
   },
-  "5837017": {
-   "done": true,
-   "kickoff": "2026-12-19T15:00:00.000Z",
-   "url": "/matches/wrexham-vs-queens-park-rangers/3b8ozg#5837017",
-   "home": "Wrexham",
-   "away": "QPR",
-   "league": "Championship"
-  },
   "6893645": {
    "done": true,
    "kickoff": "2026-12-21T17:00:00.000Z",
@@ -1441,14 +1249,6 @@
    "home": "HamKam",
    "away": "Kongsvinger",
    "league": "Eliteserien Qualification"
-  },
-  "5883783": {
-   "done": true,
-   "kickoff": "2026-12-19T17:45:00.000Z",
-   "url": "/matches/real-jaen-vs-juventud-torremolinos-cf/x30h4xt#5883783",
-   "home": "Real Jaén",
-   "away": "Juventud Torremolinos CF",
-   "league": "Primera Federación"
   },
   "5904847": {
    "done": true,
@@ -1472,14 +1272,6 @@
    "url": "/matches/servette-vs-young-boys/3apu7m#5804325",
    "home": "Servette",
    "away": "Young Boys",
-   "league": "Super League"
-  },
-  "5804324": {
-   "done": true,
-   "kickoff": "2026-12-19T17:00:00.000Z",
-   "url": "/matches/lausanne-vs-st-gallen/2nls8i#5804324",
-   "home": "Lausanne",
-   "away": "St. Gallen",
    "league": "Super League"
   },
   "6844216": {
@@ -1514,14 +1306,6 @@
    "away": "Celtic",
    "league": "Premiership"
   },
-  "5794009": {
-   "done": true,
-   "kickoff": "2026-12-19T15:00:00.000Z",
-   "url": "/matches/dundee-fc-vs-motherwell/2qqif1#5794009",
-   "home": "Motherwell",
-   "away": "Dundee FC",
-   "league": "Premiership"
-  },
   "5804327": {
    "done": true,
    "kickoff": "2026-12-20T13:00:00.000Z",
@@ -1530,14 +1314,6 @@
    "away": "Lugano",
    "league": "Super League"
   },
-  "5794007": {
-   "done": true,
-   "kickoff": "2026-12-19T15:00:00.000Z",
-   "url": "/matches/kilmarnock-vs-dundee-united/2ua3su#5794007",
-   "home": "Dundee United",
-   "away": "Kilmarnock",
-   "league": "Premiership"
-  },
   "5853591": {
    "done": true,
    "kickoff": "2026-12-20T15:00:00.000Z",
@@ -1545,14 +1321,6 @@
    "home": "UTA Arad",
    "away": "Universitatea Cluj",
    "league": "Superliga"
-  },
-  "5868175": {
-   "done": true,
-   "kickoff": "2026-12-19T20:00:00.000Z",
-   "url": "/matches/real-sociedad-vs-barcelona/2g0lhd#5868175",
-   "home": "Barcelona",
-   "away": "Real Sociedad",
-   "league": "LaLiga"
   },
   "5804326": {
    "done": true,
@@ -1737,7 +1505,7 @@
    "season": "2026/2027",
    "matches": 15,
    "goals": 3,
-   "xg": "1.83"
+   "xg": "1.87"
   },
   "1129082": {
    "total": 1,
@@ -2231,7 +1999,7 @@
    "total": 1,
    "league": "1. Division",
    "season": "2026/2027",
-   "matches": 4,
+   "matches": 3,
    "goals": 0,
    "xg": null
   },
@@ -2572,7 +2340,7 @@
    "xg": null
   },
   "520664": {
-   "total": 12,
+   "total": 13,
    "league": "Super League",
    "season": "2026/2027",
    "matches": 15,
