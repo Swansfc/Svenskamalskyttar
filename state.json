@@ -978,30 +978,6 @@
   }
  },
  "matches": {
-  "5975489": {
-   "done": true,
-   "kickoff": "2026-12-21T17:00:00.000Z",
-   "url": "/matches/pafos-fc-vs-olympiakos-nicosia/ime85#5975489",
-   "home": "Olympiakos Nicosia",
-   "away": "Pafos FC",
-   "league": "Cyprus League"
-  },
-  "5795569": {
-   "done": true,
-   "kickoff": "2026-12-21T20:00:00.000Z",
-   "url": "/matches/chelsea-vs-aston-villa/2w6q11#5795569",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "league": "Premier League"
-  },
-  "1000019232": {
-   "done": false,
-   "kickoff": "2026-12-21T19:00:00.000Z",
-   "url": "/matches/sunderland-u21-vs-fulham-u21/h1mi20io#1000019232",
-   "home": "Sunderland U21",
-   "away": "Fulham U21",
-   "league": "Premier League 2"
-  },
   "5837177": {
    "done": true,
    "kickoff": "2026-12-22T19:45:00.000Z",
@@ -1057,22 +1033,6 @@
    "home": "Braga",
    "away": "Académico Viseu",
    "league": "Liga Portugal"
-  },
-  "5887714": {
-   "done": true,
-   "kickoff": "2026-12-21T18:45:00.000Z",
-   "url": "/matches/rio-ave-vs-benfica/2kcx47#5887714",
-   "home": "Rio Ave",
-   "away": "Benfica",
-   "league": "Liga Portugal"
-  },
-  "6893645": {
-   "done": true,
-   "kickoff": "2026-12-21T17:00:00.000Z",
-   "url": "/matches/kongsvinger-vs-hamarkameratene/2ab2ry#6893645",
-   "home": "HamKam",
-   "away": "Kongsvinger",
-   "league": "Eliteserien Qualification"
   },
   "6844222": {
    "done": true,
@@ -1241,6 +1201,78 @@
    "home": "Avellino",
    "away": "Juve Stabia",
    "league": "Serie B"
+  },
+  "5811850": {
+   "done": false,
+   "kickoff": "2026-12-27T18:15:00.000Z",
+   "url": "/matches/kv-mechelen-vs-zulte-waregem/2qncp1#5811850",
+   "home": "KV Mechelen",
+   "away": "Zulte Waregem",
+   "league": "First Division A"
+  },
+  "5811847": {
+   "done": false,
+   "kickoff": "2026-12-27T15:00:00.000Z",
+   "url": "/matches/lommel-vs-genk/2ax8wc#5811847",
+   "home": "Genk",
+   "away": "Lommel",
+   "league": "First Division A"
+  },
+  "5795577": {
+   "done": false,
+   "kickoff": "2026-12-27T19:00:00.000Z",
+   "url": "/matches/arsenal-vs-crystal-palace/36ytc8#5795577",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "league": "Premier League"
+  },
+  "5887723": {
+   "done": false,
+   "kickoff": "2026-12-27T15:30:00.000Z",
+   "url": "/matches/santa-clara-vs-estrela-da-amadora/7dvqwitj#5887723",
+   "home": "Santa Clara",
+   "away": "Estrela da Amadora",
+   "league": "Liga Portugal"
+  },
+  "5967227": {
+   "done": false,
+   "kickoff": "2026-12-27T18:30:00.000Z",
+   "url": "/matches/hellas-verona-vs-sampdoria/38809f#5967227",
+   "home": "Sampdoria",
+   "away": "Hellas Verona",
+   "league": "Serie B"
+  },
+  "5811848": {
+   "done": false,
+   "kickoff": "2026-12-27T17:30:00.000Z",
+   "url": "/matches/royal-antwerp-vs-gent/3au4i1#5811848",
+   "home": "Gent",
+   "away": "Royal Antwerp",
+   "league": "First Division A"
+  },
+  "5967228": {
+   "done": false,
+   "kickoff": "2026-12-27T14:00:00.000Z",
+   "url": "/matches/carrarese-vs-sudtirol/8tjox42#5967228",
+   "home": "Südtirol",
+   "away": "Carrarese",
+   "league": "Serie B"
+  },
+  "5888155": {
+   "done": false,
+   "kickoff": "2026-12-27T20:30:00.000Z",
+   "url": "/matches/farense-vs-portimonense/2217sa#5888155",
+   "home": "Farense",
+   "away": "Portimonense",
+   "league": "Liga Portugal 2"
+  },
+  "5811845": {
+   "done": false,
+   "kickoff": "2026-12-27T12:30:00.000Z",
+   "url": "/matches/anderlecht-vs-sttruiden/2vcqs1#5811845",
+   "home": "Anderlecht",
+   "away": "St.Truiden",
+   "league": "First Division A"
   }
  },
  "stats": {
@@ -3073,7 +3105,7 @@
    "season": "2026/2027",
    "matches": 12,
    "goals": 1,
-   "xg": "2.19"
+   "xg": "2.15"
   },
   "1612762": {
    "total": 5,
@@ -3081,7 +3113,7 @@
    "season": "2026/2027",
    "matches": 15,
    "goals": 3,
-   "xg": "1.68"
+   "xg": "1.65"
   },
   "1338075": {
    "total": 1,
