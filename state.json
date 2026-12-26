@@ -978,22 +978,6 @@
   }
  },
  "matches": {
-  "5837177": {
-   "done": true,
-   "kickoff": "2026-12-22T19:45:00.000Z",
-   "url": "/matches/leyton-orient-vs-mansfield-town/2qa4tr#5837177",
-   "home": "Mansfield",
-   "away": "Leyton Orient",
-   "league": "League One"
-  },
-  "6011968": {
-   "done": true,
-   "kickoff": "2026-12-22T12:00:00.000Z",
-   "url": "/matches/persija-jakarta-vs-persijap-jepara/p2m09er#6011968",
-   "home": "Persijap Jepara",
-   "away": "Persija Jakarta",
-   "league": "Super League"
-  },
   "6842731": {
    "done": true,
    "kickoff": "2026-12-23T15:00:00.000Z",
@@ -1026,28 +1010,12 @@
    "away": "AE Larissa",
    "league": "Cup"
   },
-  "5887711": {
-   "done": true,
-   "kickoff": "2026-12-22T18:45:00.000Z",
-   "url": "/matches/academico-viseu-vs-braga/1789id#5887711",
-   "home": "Braga",
-   "away": "Académico Viseu",
-   "league": "Liga Portugal"
-  },
   "6844222": {
    "done": true,
    "kickoff": "2026-12-23T12:00:00.000Z",
    "url": "/matches/sivasspor-vs-samsunspor/24d0em#6844222",
    "home": "Sivasspor",
    "away": "Samsunspor",
-   "league": "Cup Qualification"
-  },
-  "6844216": {
-   "done": true,
-   "kickoff": "2026-12-22T13:30:00.000Z",
-   "url": "/matches/kasmpasa-vs-malatya-yesilyurt-belediyespor/7mholfw5#6844216",
-   "home": "Kasımpaşa",
-   "away": "Malatya Yesilyurt Belediyespor",
    "league": "Cup Qualification"
   },
   "5795575": {
@@ -1273,6 +1241,22 @@
    "home": "Anderlecht",
    "away": "St.Truiden",
    "league": "First Division A"
+  },
+  "5887720": {
+   "done": false,
+   "kickoff": "2026-12-28T18:00:00.000Z",
+   "url": "/matches/maritimo-vs-braga/3gtlwe#5887720",
+   "home": "Marítimo",
+   "away": "Braga",
+   "league": "Liga Portugal"
+  },
+  "5948244": {
+   "done": false,
+   "kickoff": "2026-12-28T15:00:00.000Z",
+   "url": "/matches/st-albans-vs-wingate-finchley/imkj5jm#5948244",
+   "home": "Wingate & Finchley",
+   "away": "St Albans",
+   "league": "Isthmian Premier Division"
   }
  },
  "stats": {
