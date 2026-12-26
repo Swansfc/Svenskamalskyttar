@@ -1035,7 +1035,7 @@
    "league": "Premier League"
   },
   "1000017058": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T15:00:00.000Z",
    "url": "/matches/bonnyrigg-rose-vs-stirling-university-fc/1z843rkg#1000017058",
    "home": "Stirling University FC",
@@ -1043,7 +1043,7 @@
    "league": "Highland / Lowland"
   },
   "5795579": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T15:00:00.000Z",
    "url": "/matches/fulham-vs-brighton-hove-albion/3c2rvp#5795579",
    "home": "Fulham",
@@ -1051,7 +1051,7 @@
    "league": "Premier League"
   },
   "5837333": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T15:00:00.000Z",
    "url": "/matches/leyton-orient-vs-milton-keynes-dons/2e01of#5837333",
    "home": "MK Dons",
@@ -1059,7 +1059,7 @@
    "league": "League One"
   },
   "5794012": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T15:00:00.000Z",
    "url": "/matches/celtic-vs-motherwell/39bwt1#5794012",
    "home": "Celtic",
@@ -1067,7 +1067,7 @@
    "league": "Premiership"
   },
   "5837024": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T15:00:00.000Z",
    "url": "/matches/preston-north-end-vs-derby-county/2usdc2#5837024",
    "home": "Preston",
@@ -1075,7 +1075,7 @@
    "league": "Championship"
   },
   "5837025": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T15:00:00.000Z",
    "url": "/matches/bristol-city-vs-queens-park-rangers/2uzjjr#5837025",
    "home": "QPR",
@@ -1091,7 +1091,7 @@
    "league": "Championship"
   },
   "5837029": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T15:00:00.000Z",
    "url": "/matches/wolverhampton-wanderers-vs-swansea-city/2v1xt1#5837029",
    "home": "Wolves",
@@ -1099,7 +1099,7 @@
    "league": "Championship"
   },
   "5795578": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T15:00:00.000Z",
    "url": "/matches/sunderland-vs-everton/2fgq72#5795578",
    "home": "Everton",
@@ -1123,7 +1123,7 @@
    "league": "Super League"
   },
   "5811849": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T15:00:00.000Z",
    "url": "/matches/kortrijk-vs-cercle-brugge/2ui216#5811849",
    "home": "Kortrijk",
@@ -1131,7 +1131,7 @@
    "league": "First Division A"
   },
   "5795584": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T15:00:00.000Z",
    "url": "/matches/tottenham-hotspur-vs-afc-bournemouth/2gqg4e#5795584",
    "home": "Tottenham",
@@ -1139,7 +1139,7 @@
    "league": "Premier League"
   },
   "5794016": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T17:45:00.000Z",
    "url": "/matches/rangers-vs-kilmarnock/2fika2#5794016",
    "home": "Kilmarnock",
@@ -1147,7 +1147,7 @@
    "league": "Premiership"
   },
   "5795580": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T17:30:00.000Z",
    "url": "/matches/liverpool-vs-hull-city/2ha38a#5795580",
    "home": "Hull",
@@ -1155,7 +1155,7 @@
    "league": "Premier League"
   },
   "5837027": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T15:00:00.000Z",
    "url": "/matches/wrexham-vs-stoke-city/3bi4wn#5837027",
    "home": "Stoke",
@@ -1163,7 +1163,7 @@
    "league": "Championship"
   },
   "5967220": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T16:15:00.000Z",
    "url": "/matches/juve-stabia-vs-avellino/1czsuw#5967220",
    "home": "Avellino",
@@ -1280,9 +1280,9 @@
    "total": 4,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 15,
-   "goals": 3,
-   "xg": "2.94"
+   "matches": 16,
+   "goals": 4,
+   "xg": "3.63"
   },
   "1386775": {
    "total": 1,
@@ -2735,8 +2735,8 @@
    "total": 0,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 1,
-   "goals": 0,
+   "matches": 2,
+   "goals": 1,
    "xg": null
   },
   "2388791": {
