@@ -1027,7 +1027,7 @@
    "league": "Premier League"
   },
   "5795583": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T20:00:00.000Z",
    "url": "/matches/manchester-city-vs-newcastle-united/2waqez#5795583",
    "home": "Newcastle",
@@ -1107,7 +1107,7 @@
    "league": "Premier League"
   },
   "5811853": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-26T19:45:00.000Z",
    "url": "/matches/union-stgilloise-vs-standard-liege/2o2d9v#5811853",
    "home": "Standard Liège",
