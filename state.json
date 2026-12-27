@@ -978,46 +978,6 @@
   }
  },
  "matches": {
-  "6842731": {
-   "done": true,
-   "kickoff": "2026-12-23T15:00:00.000Z",
-   "url": "/matches/kalamata-vs-kifisia-fc/1j2uy5lh#6842731",
-   "home": "Kifisia FC",
-   "away": "Kalamata",
-   "league": "Cup"
-  },
-  "6842732": {
-   "done": true,
-   "kickoff": "2026-12-23T15:00:00.000Z",
-   "url": "/matches/ofi-crete-vs-asteras-tripolis/1smqide#6842732",
-   "home": "OFI Crete",
-   "away": "Asteras Tripolis",
-   "league": "Cup"
-  },
-  "6842730": {
-   "done": true,
-   "kickoff": "2026-12-23T13:00:00.000Z",
-   "url": "/matches/niki-volou-vs-aris-thessaloniki/1oh3v1#6842730",
-   "home": "Aris Thessaloniki",
-   "away": "Niki Volou",
-   "league": "Cup"
-  },
-  "6842733": {
-   "done": true,
-   "kickoff": "2026-12-23T17:00:00.000Z",
-   "url": "/matches/ae-larissa-vs-paok-thessaloniki/2bf4ox#6842733",
-   "home": "PAOK Thessaloniki",
-   "away": "AE Larissa",
-   "league": "Cup"
-  },
-  "6844222": {
-   "done": true,
-   "kickoff": "2026-12-23T12:00:00.000Z",
-   "url": "/matches/sivasspor-vs-samsunspor/24d0em#6844222",
-   "home": "Sivasspor",
-   "away": "Samsunspor",
-   "league": "Cup Qualification"
-  },
   "5795575": {
    "done": true,
    "kickoff": "2026-12-26T12:30:00.000Z",
@@ -1257,6 +1217,78 @@
    "home": "Wingate & Finchley",
    "away": "St Albans",
    "league": "Isthmian Premier Division"
+  },
+  "5887724": {
+   "done": false,
+   "kickoff": "2026-12-29T20:45:00.000Z",
+   "url": "/matches/sporting-cp-vs-benfica/35o6xq#5887724",
+   "home": "Benfica",
+   "away": "Sporting CP",
+   "league": "Liga Portugal"
+  },
+  "5837344": {
+   "done": false,
+   "kickoff": "2026-12-29T19:45:00.000Z",
+   "url": "/matches/leicester-city-vs-leyton-orient/29izjt#5837344",
+   "home": "Leyton Orient",
+   "away": "Leicester",
+   "league": "League One"
+  },
+  "5837040": {
+   "done": false,
+   "kickoff": "2026-12-29T19:45:00.000Z",
+   "url": "/matches/preston-north-end-vs-west-bromwich-albion/2er2a4#5837040",
+   "home": "West Brom",
+   "away": "Preston",
+   "league": "Championship"
+  },
+  "5837031": {
+   "done": false,
+   "kickoff": "2026-12-29T19:45:00.000Z",
+   "url": "/matches/bristol-city-vs-stoke-city/2v8bgu#5837031",
+   "home": "Bristol City",
+   "away": "Stoke",
+   "league": "Championship"
+  },
+  "5837032": {
+   "done": false,
+   "kickoff": "2026-12-29T19:45:00.000Z",
+   "url": "/matches/burnley-vs-lincoln-city/2a8xsp#5837032",
+   "home": "Burnley",
+   "away": "Lincoln",
+   "league": "Championship"
+  },
+  "5795590": {
+   "done": false,
+   "kickoff": "2026-12-29T19:30:00.000Z",
+   "url": "/matches/leeds-united-vs-hull-city/2fd1z6#5795590",
+   "home": "Hull",
+   "away": "Leeds",
+   "league": "Premier League"
+  },
+  "5837038": {
+   "done": false,
+   "kickoff": "2026-12-29T19:45:00.000Z",
+   "url": "/matches/swansea-city-vs-queens-park-rangers/3d6h1w#5837038",
+   "home": "Swansea",
+   "away": "QPR",
+   "league": "Championship"
+  },
+  "5795594": {
+   "done": false,
+   "kickoff": "2026-12-29T19:30:00.000Z",
+   "url": "/matches/tottenham-hotspur-vs-brighton-hove-albion/2x42vj#5795594",
+   "home": "Tottenham",
+   "away": "Brighton",
+   "league": "Premier League"
+  },
+  "5837033": {
+   "done": false,
+   "kickoff": "2026-12-29T19:45:00.000Z",
+   "url": "/matches/sheffield-united-vs-derby-county/2xizwz#5837033",
+   "home": "Derby",
+   "away": "Sheff Utd",
+   "league": "Championship"
   }
  },
  "stats": {
@@ -1264,9 +1296,9 @@
    "total": 10,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 15,
+   "matches": 16,
    "goals": 7,
-   "xg": "8.14"
+   "xg": "9.77"
   },
   "664500": {
    "total": 4,
@@ -1277,18 +1309,18 @@
    "xg": "2.01"
   },
   "1168311": {
-   "total": 4,
+   "total": 5,
    "league": "Premier League",
    "season": "2026/2027",
    "matches": 16,
    "goals": 4,
-   "xg": "3.63"
+   "xg": "3.60"
   },
   "1386775": {
    "total": 1,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 8,
+   "matches": 9,
    "goals": 1,
    "xg": "0.17"
   },
@@ -1296,7 +1328,7 @@
    "total": 2,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 11,
+   "matches": 12,
    "goals": 2,
    "xg": "1.21"
   },
@@ -1312,15 +1344,15 @@
    "total": 1,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 10,
+   "matches": 11,
    "goals": 1,
-   "xg": "0.73"
+   "xg": "0.95"
   },
   "546252": {
    "total": 0,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 22,
+   "matches": 23,
    "goals": null,
    "xg": null
   },
@@ -1343,7 +1375,7 @@
    "total": 0,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 9,
+   "matches": 10,
    "goals": 0,
    "xg": null
   },
@@ -1375,9 +1407,9 @@
    "total": 0,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 8,
+   "matches": 9,
    "goals": 0,
-   "xg": "0.17"
+   "xg": "0.35"
   },
   "1186615": {
    "total": 0,
@@ -1391,7 +1423,7 @@
    "total": 0,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 18,
+   "matches": 19,
    "goals": null,
    "xg": null
   },
@@ -1399,9 +1431,9 @@
    "total": 2,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 13,
+   "matches": 14,
    "goals": 1,
-   "xg": "2.30"
+   "xg": "2.59"
   },
   "1051407": {
    "total": 0,
@@ -1423,9 +1455,9 @@
    "total": 7,
    "league": "First Division A",
    "season": "2026/2027",
-   "matches": 15,
+   "matches": 16,
    "goals": 3,
-   "xg": "3.34"
+   "xg": "3.61"
   },
   "1355206": {
    "total": 4,
@@ -1439,7 +1471,7 @@
    "total": 1,
    "league": "First Division A",
    "season": "2026/2027",
-   "matches": 8,
+   "matches": 9,
    "goals": 1,
    "xg": "0.10"
   },
@@ -2271,7 +2303,7 @@
    "total": 13,
    "league": "Super League",
    "season": "2026/2027",
-   "matches": 15,
+   "matches": 16,
    "goals": 12,
    "xg": null
   },
@@ -2351,9 +2383,9 @@
    "total": 0,
    "league": "Serie B",
    "season": "2026/2027",
-   "matches": 16,
+   "matches": 17,
    "goals": 0,
-   "xg": "1.22"
+   "xg": "1.37"
   },
   "837060": {
    "total": 1,
@@ -2732,7 +2764,7 @@
    "xg": null
   },
   "1414866": {
-   "total": 0,
+   "total": 1,
    "league": "Championship",
    "season": "2026/2027",
    "matches": 2,
@@ -2999,9 +3031,9 @@
    "total": 0,
    "league": "Premiership",
    "season": "2026/2027",
-   "matches": 15,
+   "matches": 16,
    "goals": 0,
-   "xg": "0.83"
+   "xg": "0.88"
   },
   "1818216": {
    "total": 1,
@@ -3207,9 +3239,9 @@
    "total": 1,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 22,
+   "matches": 23,
    "goals": 1,
-   "xg": "1.57"
+   "xg": "1.63"
   }
  }
 }
