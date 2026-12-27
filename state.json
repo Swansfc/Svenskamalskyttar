@@ -1131,7 +1131,7 @@
    "league": "Serie B"
   },
   "5811850": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-27T18:15:00.000Z",
    "url": "/matches/kv-mechelen-vs-zulte-waregem/2qncp1#5811850",
    "home": "KV Mechelen",
@@ -1139,7 +1139,7 @@
    "league": "First Division A"
   },
   "5811847": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-27T15:00:00.000Z",
    "url": "/matches/lommel-vs-genk/2ax8wc#5811847",
    "home": "Genk",
@@ -1155,7 +1155,7 @@
    "league": "Premier League"
   },
   "5887723": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-27T15:30:00.000Z",
    "url": "/matches/santa-clara-vs-estrela-da-amadora/7dvqwitj#5887723",
    "home": "Santa Clara",
@@ -1163,7 +1163,7 @@
    "league": "Liga Portugal"
   },
   "5967227": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-27T18:30:00.000Z",
    "url": "/matches/hellas-verona-vs-sampdoria/38809f#5967227",
    "home": "Sampdoria",
@@ -1171,7 +1171,7 @@
    "league": "Serie B"
   },
   "5811848": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-27T17:30:00.000Z",
    "url": "/matches/royal-antwerp-vs-gent/3au4i1#5811848",
    "home": "Gent",
@@ -2351,9 +2351,9 @@
    "total": 5,
    "league": "Serie B",
    "season": "2026/2027",
-   "matches": 16,
-   "goals": 4,
-   "xg": "3.75"
+   "matches": 17,
+   "goals": 5,
+   "xg": "4.07"
   },
   "1427017": {
    "total": 2,

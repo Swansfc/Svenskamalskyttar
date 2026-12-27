@@ -1,5 +1,20 @@
 [
  {
+  "matchId": "5967227",
+  "playerId": "1156568",
+  "player": "Amin Sarr",
+  "minute": 67,
+  "added": null,
+  "date": "2026-12-27T18:30:00.000Z",
+  "home": "Sampdoria",
+  "away": "Hellas Verona",
+  "score": "2–3",
+  "xg": 0.32,
+  "league": "Serie B",
+  "country": "Italien",
+  "team": "Hellas Verona"
+ },
+ {
   "matchId": "5795579",
   "playerId": "1168311",
   "player": "Yasin Ayari",
