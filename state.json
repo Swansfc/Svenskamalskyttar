@@ -1203,7 +1203,7 @@
    "league": "First Division A"
   },
   "5887720": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-28T18:00:00.000Z",
    "url": "/matches/maritimo-vs-braga/3gtlwe#5887720",
    "home": "Marítimo",
@@ -1211,7 +1211,7 @@
    "league": "Liga Portugal"
   },
   "5948244": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-28T15:00:00.000Z",
    "url": "/matches/st-albans-vs-wingate-finchley/imkj5jm#5948244",
    "home": "Wingate & Finchley",
