@@ -11,11 +11,10 @@
 [hidden]{display:none!important}
 body{background:var(--bg);color:var(--ink);font:400 16px/1.4 "Josefin Sans",system-ui,sans-serif;min-height:100vh}
 button,input{font:inherit;color:inherit}
-header{position:relative;overflow:hidden;padding:calc(16px + env(safe-area-inset-top)) 20px 14px;background:linear-gradient(160deg,#0b2d5c,#071a35 70%);border-bottom:3px solid var(--yellow)}
-header::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--yellow),var(--yellow)) 22% 0/22px 100% no-repeat,linear-gradient(var(--yellow),var(--yellow)) 0 56%/100% 22px no-repeat;opacity:.09}
+header{background:#060b17;padding-top:env(safe-area-inset-top);border-bottom:3px solid var(--yellow)}
+header img{display:block;width:100%;max-width:1000px;height:auto;margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .wrap{position:relative;max-width:640px;margin:0 auto}
-h1{font:700 clamp(28px,8vw,38px)/1.1 "Josefin Sans",sans-serif}
-header p{margin-top:2px;font-size:15px;color:var(--soft)}
 main{padding:16px 16px 48px}
 .bar{display:flex;gap:10px;align-items:center}
 .tabs{flex:1;display:flex;padding:4px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
@@ -63,10 +62,10 @@ p.msg{margin-top:20px;color:var(--soft)}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <h1>Svenska Målskyttar</h1>
-  <p>Svenska fotbollsspelares mål utomlands</p>
-</div></header>
+<header>
+  <h1 class="sr">Svenska Målskyttar</h1>
+  <img src="header.jpg" width="1555" height="169" alt="Svenska Målskyttar, svenska fotbollsspelares mål utomlands">
+</header>
 <main class="wrap">
   <div class="bar">
     <div class="tabs">
