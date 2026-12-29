@@ -978,14 +978,6 @@
   }
  },
  "matches": {
-  "5795575": {
-   "done": true,
-   "kickoff": "2026-12-26T12:30:00.000Z",
-   "url": "/matches/leeds-united-vs-aston-villa/2w9xjd#5795575",
-   "home": "Aston Villa",
-   "away": "Leeds",
-   "league": "Premier League"
-  },
   "5795583": {
    "done": true,
    "kickoff": "2026-12-26T20:00:00.000Z",
@@ -1042,14 +1034,6 @@
    "away": "Bristol City",
    "league": "Championship"
   },
-  "5837019": {
-   "done": true,
-   "kickoff": "2026-12-26T12:30:00.000Z",
-   "url": "/matches/burnley-vs-bolton-wanderers/2bj2rs#5837019",
-   "home": "Bolton",
-   "away": "Burnley",
-   "league": "Championship"
-  },
   "5837029": {
    "done": true,
    "kickoff": "2026-12-26T15:00:00.000Z",
@@ -1073,14 +1057,6 @@
    "home": "Standard Liège",
    "away": "Union St.Gilloise",
    "league": "First Division A"
-  },
-  "6011976": {
-   "done": true,
-   "kickoff": "2026-12-26T12:00:00.000Z",
-   "url": "/matches/persija-jakarta-vs-pss-sleman/3lk9dot4#6011976",
-   "home": "PSS Sleman",
-   "away": "Persija Jakarta",
-   "league": "Super League"
   },
   "5811849": {
    "done": true,
@@ -2425,7 +2401,7 @@
    "season": "2026/2027",
    "matches": 17,
    "goals": 5,
-   "xg": "4.07"
+   "xg": "4.10"
   },
   "1427017": {
    "total": 2,
