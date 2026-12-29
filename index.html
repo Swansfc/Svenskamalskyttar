@@ -12,7 +12,15 @@
 body{background:var(--bg);color:var(--ink);font:400 16px/1.4 "Josefin Sans",system-ui,sans-serif;min-height:100vh}
 button,input{font:inherit;color:inherit}
 header{background:#060b17;padding-top:env(safe-area-inset-top);border-bottom:3px solid var(--yellow)}
-header img{display:block;width:100%;max-width:1000px;height:auto;margin:0 auto}
+header .hd-wide{display:block;width:100%;max-width:1000px;height:auto;margin:0 auto}
+.hd-m{position:relative;overflow:hidden;max-width:560px;margin:0 auto;padding:20px 16px 0;text-align:center;background:radial-gradient(75% 65% at 50% 100%,#2556b5 0%,#0c2350 55%,transparent 100%)}
+.hd-m .strokes{position:absolute;top:0;left:0;width:190px;opacity:.95;pointer-events:none}
+.hd-m .title{position:relative;display:block}
+.hd-m .title span{display:block;padding-left:.6em;font:600 clamp(13px,3.8vw,17px) "Josefin Sans",sans-serif;letter-spacing:.6em;color:#f4c63d}
+.hd-m .title strong{display:block;margin-top:2px;font:700 clamp(36px,11.5vw,56px)/1 "Josefin Sans",sans-serif;letter-spacing:.05em;color:#fff}
+.hd-m .man{position:relative;display:block;width:100%;max-width:440px;height:auto;margin:2px auto 0}
+@media (max-width:699px){header .hd-wide{display:none}}
+@media (min-width:700px){.hd-m{display:none}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .wrap{position:relative;max-width:640px;margin:0 auto}
 main{padding:16px 16px 48px}
@@ -64,7 +72,12 @@ p.msg{margin-top:20px;color:var(--soft)}
 <body>
 <header>
   <h1 class="sr">Svenska Målskyttar</h1>
-  <img src="header.jpg" width="1555" height="169" alt="Svenska Målskyttar, svenska fotbollsspelares mål utomlands">
+  <div class="hd-m" aria-hidden="true">
+    <img class="strokes" src="header-strokes.png" alt="">
+    <div class="title"><span>SVENSKA</span><strong>MÅLSKYTTAR</strong></div>
+    <img class="man" src="header-man.png" width="550" height="163" alt="">
+  </div>
+  <img class="hd-wide" src="header.jpg" width="1555" height="169" alt="Svenska Målskyttar, svenska fotbollsspelares mål utomlands">
 </header>
 <main class="wrap">
   <div class="bar">
