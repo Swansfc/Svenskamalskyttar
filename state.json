@@ -1083,7 +1083,7 @@
    "league": "Premier League"
   },
   "1000021505": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-31T13:10:00.000Z",
    "url": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#1000021505",
    "home": "Al-Ettifaq",
@@ -1099,7 +1099,7 @@
    "league": "Premier League"
   },
   "6739516": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-31T11:00:00.000Z",
    "url": "/matches/felgueiras-1932-vs-estrela-da-amadora/favt0fkr#6739516",
    "home": "Felgueiras 1932",
@@ -3064,7 +3064,7 @@
    "league": "Saudi Pro League",
    "season": "2026/2027",
    "matches": 9,
-   "goals": 1,
+   "goals": 2,
    "xg": null
   },
   "931605": {
