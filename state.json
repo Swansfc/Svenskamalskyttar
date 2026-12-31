@@ -978,78 +978,6 @@
   }
  },
  "matches": {
-  "5811850": {
-   "done": true,
-   "kickoff": "2026-12-27T18:15:00.000Z",
-   "url": "/matches/kv-mechelen-vs-zulte-waregem/2qncp1#5811850",
-   "home": "KV Mechelen",
-   "away": "Zulte Waregem",
-   "league": "First Division A"
-  },
-  "5811847": {
-   "done": true,
-   "kickoff": "2026-12-27T15:00:00.000Z",
-   "url": "/matches/lommel-vs-genk/2ax8wc#5811847",
-   "home": "Genk",
-   "away": "Lommel",
-   "league": "First Division A"
-  },
-  "5795577": {
-   "done": true,
-   "kickoff": "2026-12-27T19:00:00.000Z",
-   "url": "/matches/arsenal-vs-crystal-palace/36ytc8#5795577",
-   "home": "Crystal Palace",
-   "away": "Arsenal",
-   "league": "Premier League"
-  },
-  "5887723": {
-   "done": true,
-   "kickoff": "2026-12-27T15:30:00.000Z",
-   "url": "/matches/santa-clara-vs-estrela-da-amadora/7dvqwitj#5887723",
-   "home": "Santa Clara",
-   "away": "Estrela da Amadora",
-   "league": "Liga Portugal"
-  },
-  "5967227": {
-   "done": true,
-   "kickoff": "2026-12-27T18:30:00.000Z",
-   "url": "/matches/hellas-verona-vs-sampdoria/38809f#5967227",
-   "home": "Sampdoria",
-   "away": "Hellas Verona",
-   "league": "Serie B"
-  },
-  "5811848": {
-   "done": true,
-   "kickoff": "2026-12-27T17:30:00.000Z",
-   "url": "/matches/royal-antwerp-vs-gent/3au4i1#5811848",
-   "home": "Gent",
-   "away": "Royal Antwerp",
-   "league": "First Division A"
-  },
-  "5967228": {
-   "done": true,
-   "kickoff": "2026-12-27T14:00:00.000Z",
-   "url": "/matches/carrarese-vs-sudtirol/8tjox42#5967228",
-   "home": "Südtirol",
-   "away": "Carrarese",
-   "league": "Serie B"
-  },
-  "5888155": {
-   "done": true,
-   "kickoff": "2026-12-27T20:30:00.000Z",
-   "url": "/matches/farense-vs-portimonense/2217sa#5888155",
-   "home": "Farense",
-   "away": "Portimonense",
-   "league": "Liga Portugal 2"
-  },
-  "5811845": {
-   "done": true,
-   "kickoff": "2026-12-27T12:30:00.000Z",
-   "url": "/matches/anderlecht-vs-sttruiden/2vcqs1#5811845",
-   "home": "Anderlecht",
-   "away": "St.Truiden",
-   "league": "First Division A"
-  },
   "5887720": {
    "done": true,
    "kickoff": "2026-12-28T18:00:00.000Z",
@@ -1281,6 +1209,142 @@
    "home": "West Brom",
    "away": "Stoke",
    "league": "Championship"
+  },
+  "5883797": {
+   "done": false,
+   "kickoff": "2027-01-03T11:00:00.000Z",
+   "url": "/matches/juventud-torremolinos-cf-vs-ud-ibiza/e98eylcj#5883797",
+   "home": "Juventud Torremolinos CF",
+   "away": "UD Ibiza",
+   "league": "Primera Federación"
+  },
+  "5795595": {
+   "done": false,
+   "kickoff": "2027-01-02T17:30:00.000Z",
+   "url": "/matches/afc-bournemouth-vs-aston-villa/2yooch#5795595",
+   "home": "Bournemouth",
+   "away": "Aston Villa",
+   "league": "Premier League"
+  },
+  "5975497": {
+   "done": false,
+   "kickoff": "2027-01-02T16:00:00.000Z",
+   "url": "/matches/pafos-fc-vs-aek-larnaca/tduim#5975497",
+   "home": "Pafos FC",
+   "away": "AEK Larnaca",
+   "league": "Cyprus League"
+  },
+  "5795596": {
+   "done": false,
+   "kickoff": "2027-01-02T15:00:00.000Z",
+   "url": "/matches/arsenal-vs-ipswich-town/37uw12#5795596",
+   "home": "Arsenal",
+   "away": "Ipswich",
+   "league": "Premier League"
+  },
+  "5975491": {
+   "done": false,
+   "kickoff": "2027-01-02T15:00:00.000Z",
+   "url": "/matches/anorthosis-vs-apoel-nicosia/1ts305#5975491",
+   "home": "APOEL Nicosia",
+   "away": "Anorthosis",
+   "league": "Cyprus League"
+  },
+  "5803031": {
+   "done": false,
+   "kickoff": "2027-01-02T20:00:00.000Z",
+   "url": "/matches/monaco-vs-nice/372lud#5803031",
+   "home": "Monaco",
+   "away": "Nice",
+   "league": "Ligue 1"
+  },
+  "5795603": {
+   "done": false,
+   "kickoff": "2027-01-02T15:00:00.000Z",
+   "url": "/matches/fulham-vs-nottingham-forest/3c2cdu#5795603",
+   "home": "Nottm Forest",
+   "away": "Fulham",
+   "league": "Premier League"
+  },
+  "5948251": {
+   "done": false,
+   "kickoff": "2027-01-02T15:00:00.000Z",
+   "url": "/matches/wingate-finchley-vs-enfield-town/1z93uyi5#5948251",
+   "home": "Enfield Town",
+   "away": "Wingate & Finchley",
+   "league": "Isthmian Premier Division"
+  },
+  "5794028": {
+   "done": false,
+   "kickoff": "2027-01-03T12:00:00.000Z",
+   "url": "/matches/rangers-vs-celtic/2tlijm#5794028",
+   "home": "Rangers",
+   "away": "Celtic",
+   "league": "Premiership"
+  },
+  "5794027": {
+   "done": false,
+   "kickoff": "2027-01-02T15:00:00.000Z",
+   "url": "/matches/st-johnstone-vs-motherwell/2sqava#5794027",
+   "home": "Motherwell",
+   "away": "St. Johnstone",
+   "league": "Premiership"
+  },
+  "5803033": {
+   "done": false,
+   "kickoff": "2027-01-02T20:00:00.000Z",
+   "url": "/matches/angers-vs-toulouse/2p4l8e#5803033",
+   "home": "Toulouse",
+   "away": "Angers",
+   "league": "Ligue 1"
+  },
+  "5795604": {
+   "done": false,
+   "kickoff": "2027-01-02T15:00:00.000Z",
+   "url": "/matches/sunderland-vs-hull-city/2fgcyx#5795604",
+   "home": "Sunderland",
+   "away": "Hull",
+   "league": "Premier League"
+  },
+  "5749804": {
+   "done": false,
+   "kickoff": "2027-01-02T14:00:00.000Z",
+   "url": "/matches/fiorentina-vs-lazio/2etzl8#5749804",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "league": "Serie A"
+  },
+  "5794026": {
+   "done": false,
+   "kickoff": "2027-01-02T15:00:00.000Z",
+   "url": "/matches/kilmarnock-vs-heart-midlothian/2tf6ix#5794026",
+   "home": "Hearts",
+   "away": "Kilmarnock",
+   "league": "Premiership"
+  },
+  "5868183": {
+   "done": false,
+   "kickoff": "2027-01-02T20:00:00.000Z",
+   "url": "/matches/espanyol-vs-barcelona/2fzuy6#5868183",
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "league": "LaLiga"
+  },
+  "5795601": {
+   "done": false,
+   "kickoff": "2027-01-02T15:00:00.000Z",
+   "url": "/matches/liverpool-vs-coventry-city/2hatyh#5795601",
+   "home": "Liverpool",
+   "away": "Coventry",
+   "league": "Premier League"
+  },
+  "5795598": {
+   "done": false,
+   "kickoff": "2027-01-02T12:30:00.000Z",
+   "url": "/matches/brighton-hove-albion-vs-manchester-united/3goccs#5795598",
+   "home": "Brighton",
+   "away": "Man United",
+   "league": "Premier League"
   }
  },
  "stats": {
@@ -1288,17 +1352,17 @@
    "total": 10,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 16,
+   "matches": 17,
    "goals": 7,
-   "xg": "9.77"
+   "xg": "10.16"
   },
   "664500": {
    "total": 4,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 13,
+   "matches": 14,
    "goals": 0,
-   "xg": "2.01"
+   "xg": "2.03"
   },
   "1168311": {
    "total": 5,
@@ -1320,7 +1384,7 @@
    "total": 2,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 12,
+   "matches": 13,
    "goals": 2,
    "xg": "1.21"
   },
@@ -1336,7 +1400,7 @@
    "total": 1,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 11,
+   "matches": 12,
    "goals": 1,
    "xg": "0.95"
   },
@@ -3007,7 +3071,7 @@
    "total": 8,
    "league": "Premiership",
    "season": "2026/2027",
-   "matches": 15,
+   "matches": 16,
    "goals": 6,
    "xg": "7.67"
   },
@@ -3015,7 +3079,7 @@
    "total": 1,
    "league": "Premiership",
    "season": "2026/2027",
-   "matches": 16,
+   "matches": 17,
    "goals": 1,
    "xg": "0.92"
   },
@@ -3023,7 +3087,7 @@
    "total": 0,
    "league": "Premiership",
    "season": "2026/2027",
-   "matches": 16,
+   "matches": 17,
    "goals": 0,
    "xg": "0.88"
   },
