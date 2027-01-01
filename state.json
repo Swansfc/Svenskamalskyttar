@@ -409,8 +409,8 @@
    "teamId": 8473
   },
   "1611427": {
-   "team": "IFK Mariehamn",
-   "teamId": 6634
+   "team": "Elfsborg",
+   "teamId": 8014
   },
   "1667734": {
    "team": "SJK",
@@ -421,8 +421,8 @@
    "teamId": 6634
   },
   "1353420": {
-   "team": "IFK Mariehamn",
-   "teamId": 6634
+   "team": "Brommapojkarna",
+   "teamId": 8501
   },
   "1352608": {
    "team": "VPS",
@@ -673,8 +673,8 @@
    "teamId": 8476
   },
   "1351565": {
-   "team": "Östers IF",
-   "teamId": 8641
+   "team": "Bodø/Glimt",
+   "teamId": 8402
   },
   "1196237": {
    "team": "Lillestrøm",
@@ -689,16 +689,16 @@
    "teamId": 4722
   },
   "1245539": {
-   "team": "Degerfors",
-   "teamId": 6544
+   "team": "Sandefjord",
+   "teamId": 8609
   },
   "1710568": {
    "team": "Fredrikstad",
    "teamId": 8417
   },
   "1276180": {
-   "team": "Örgryte",
-   "teamId": 10002
+   "team": "Tromsø",
+   "teamId": 8608
   },
   "948063": {
    "team": "Aalesund",
@@ -729,8 +729,8 @@
    "teamId": 8179
   },
   "1067271": {
-   "team": "Moss",
-   "teamId": 8405
+   "team": "Hamarkameratene",
+   "teamId": 8448
   },
   "1338515": {
    "team": "Strømmen",
@@ -978,22 +978,6 @@
   }
  },
  "matches": {
-  "5887720": {
-   "done": true,
-   "kickoff": "2026-12-28T18:00:00.000Z",
-   "url": "/matches/maritimo-vs-braga/3gtlwe#5887720",
-   "home": "Marítimo",
-   "away": "Braga",
-   "league": "Liga Portugal"
-  },
-  "5948244": {
-   "done": true,
-   "kickoff": "2026-12-28T15:00:00.000Z",
-   "url": "/matches/st-albans-vs-wingate-finchley/imkj5jm#5948244",
-   "home": "Wingate & Finchley",
-   "away": "St Albans",
-   "league": "Isthmian Premier Division"
-  },
   "5887724": {
    "done": true,
    "kickoff": "2026-12-29T20:45:00.000Z",
@@ -1345,6 +1329,110 @@
    "home": "Brighton",
    "away": "Man United",
    "league": "Premier League"
+  },
+  "5795599": {
+   "done": false,
+   "kickoff": "2027-01-03T14:00:00.000Z",
+   "url": "/matches/chelsea-vs-newcastle-united/2wabz1#5795599",
+   "home": "Chelsea",
+   "away": "Newcastle",
+   "league": "Premier League"
+  },
+  "6739517": {
+   "done": false,
+   "kickoff": "2027-01-03T18:00:00.000Z",
+   "url": "/matches/gil-vicente-vs-braga/3bf4ne#6739517",
+   "home": "Gil Vicente",
+   "away": "Braga",
+   "league": "Taca de Portugal"
+  },
+  "5803029": {
+   "done": false,
+   "kickoff": "2027-01-03T16:15:00.000Z",
+   "url": "/matches/lille-vs-strasbourg/2tr24c#5803029",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "league": "Ligue 1"
+  },
+  "5749801": {
+   "done": false,
+   "kickoff": "2027-01-03T19:45:00.000Z",
+   "url": "/matches/bologna-vs-juventus/3818fi#5749801",
+   "home": "Bologna",
+   "away": "Juventus",
+   "league": "Serie A"
+  },
+  "5868185": {
+   "done": false,
+   "kickoff": "2027-01-03T17:30:00.000Z",
+   "url": "/matches/malaga-vs-elche/3cnw4i#5868185",
+   "home": "Málaga",
+   "away": "Elche",
+   "league": "LaLiga"
+  },
+  "5749803": {
+   "done": false,
+   "kickoff": "2027-01-03T14:00:00.000Z",
+   "url": "/matches/lecce-vs-como/3bsg6y#5749803",
+   "home": "Como",
+   "away": "Lecce",
+   "league": "Serie A"
+  },
+  "5887725": {
+   "done": false,
+   "kickoff": "2027-01-03T20:30:00.000Z",
+   "url": "/matches/rio-ave-vs-vitoria-de-guimaraes/218uxf#5887725",
+   "home": "Vitória de Guimarães",
+   "away": "Rio Ave",
+   "league": "Liga Portugal"
+  },
+  "5868182": {
+   "done": false,
+   "kickoff": "2027-01-03T20:00:00.000Z",
+   "url": "/matches/deportivo-coruna-vs-celta-vigo/37gixt#5868182",
+   "home": "Celta Vigo",
+   "away": "Deportivo A Coruña",
+   "league": "LaLiga"
+  },
+  "5975492": {
+   "done": false,
+   "kickoff": "2027-01-03T17:00:00.000Z",
+   "url": "/matches/apollon-limassol-vs-omonia-nicosia/24nyxg#5975492",
+   "home": "Apollon Limassol",
+   "away": "Omonia Nicosia",
+   "league": "Cyprus League"
+  },
+  "5749809": {
+   "done": false,
+   "kickoff": "2027-01-03T14:00:00.000Z",
+   "url": "/matches/atalanta-vs-udinese/2faumq#5749809",
+   "home": "Udinese",
+   "away": "Atalanta",
+   "league": "Serie A"
+  },
+  "6739520": {
+   "done": false,
+   "kickoff": "2027-01-03T15:30:00.000Z",
+   "url": "/matches/farense-vs-academica/26bej2#6739520",
+   "home": "Farense",
+   "away": "Académica",
+   "league": "Taca de Portugal"
+  },
+  "5795602": {
+   "done": false,
+   "kickoff": "2027-01-03T16:30:00.000Z",
+   "url": "/matches/manchester-city-vs-tottenham-hotspur/2egtpx#5795602",
+   "home": "Man City",
+   "away": "Tottenham",
+   "league": "Premier League"
+  },
+  "5749807": {
+   "done": false,
+   "kickoff": "2027-01-03T17:00:00.000Z",
+   "url": "/matches/napoli-vs-parma/3bl562#5749807",
+   "home": "Parma",
+   "away": "Napoli",
+   "league": "Serie A"
   }
  },
  "stats": {
@@ -2165,10 +2253,10 @@
   },
   "1611427": {
    "total": 2,
-   "league": "Veikkausliiga",
+   "league": "Allsvenskan",
    "season": "2026",
-   "matches": 9,
-   "goals": 2,
+   "matches": 1,
+   "goals": 0,
    "xg": null
   },
   "1667734": {
@@ -2725,9 +2813,9 @@
   },
   "1245539": {
    "total": 0,
-   "league": "Allsvenskan",
+   "league": "Eliteserien",
    "season": "2026",
-   "matches": 16,
+   "matches": 9,
    "goals": 0,
    "xg": null
   },
@@ -2741,10 +2829,10 @@
   },
   "1276180": {
    "total": 4,
-   "league": "Allsvenskan",
+   "league": "Eliteserien",
    "season": "2026",
-   "matches": 9,
-   "goals": 4,
+   "matches": 1,
+   "goals": 0,
    "xg": null
   },
   "948063": {
@@ -3060,10 +3148,10 @@
    "xg": null
   },
   "560584": {
-   "total": 1,
+   "total": 2,
    "league": "Saudi Pro League",
    "season": "2026/2027",
-   "matches": 9,
+   "matches": 10,
    "goals": 2,
    "xg": null
   },
