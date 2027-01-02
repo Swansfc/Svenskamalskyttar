@@ -549,8 +549,8 @@
    "teamId": 6106
   },
   "837060": {
-   "team": "Västerås SK",
-   "teamId": 6194
+   "team": "Albirex Niigata",
+   "teamId": 4425
   },
   "932282": {
    "team": "Daejeon Hana Citizen",
@@ -761,8 +761,8 @@
    "teamId": 2182
   },
   "1184745": {
-   "team": "Górnik Zabrze",
-   "teamId": 8020
+   "team": "Swansea City",
+   "teamId": 10003
   },
   "1612523": {
    "team": "Raków Częstochowa",
@@ -978,78 +978,6 @@
   }
  },
  "matches": {
-  "5887724": {
-   "done": true,
-   "kickoff": "2026-12-29T20:45:00.000Z",
-   "url": "/matches/sporting-cp-vs-benfica/35o6xq#5887724",
-   "home": "Benfica",
-   "away": "Sporting CP",
-   "league": "Liga Portugal"
-  },
-  "5837344": {
-   "done": true,
-   "kickoff": "2026-12-29T19:45:00.000Z",
-   "url": "/matches/leicester-city-vs-leyton-orient/29izjt#5837344",
-   "home": "Leyton Orient",
-   "away": "Leicester",
-   "league": "League One"
-  },
-  "5837040": {
-   "done": true,
-   "kickoff": "2026-12-29T19:45:00.000Z",
-   "url": "/matches/preston-north-end-vs-west-bromwich-albion/2er2a4#5837040",
-   "home": "West Brom",
-   "away": "Preston",
-   "league": "Championship"
-  },
-  "5837031": {
-   "done": true,
-   "kickoff": "2026-12-29T19:45:00.000Z",
-   "url": "/matches/bristol-city-vs-stoke-city/2v8bgu#5837031",
-   "home": "Bristol City",
-   "away": "Stoke",
-   "league": "Championship"
-  },
-  "5837032": {
-   "done": true,
-   "kickoff": "2026-12-29T19:45:00.000Z",
-   "url": "/matches/burnley-vs-lincoln-city/2a8xsp#5837032",
-   "home": "Burnley",
-   "away": "Lincoln",
-   "league": "Championship"
-  },
-  "5795590": {
-   "done": true,
-   "kickoff": "2026-12-29T19:30:00.000Z",
-   "url": "/matches/leeds-united-vs-hull-city/2fd1z6#5795590",
-   "home": "Hull",
-   "away": "Leeds",
-   "league": "Premier League"
-  },
-  "5837038": {
-   "done": true,
-   "kickoff": "2026-12-29T19:45:00.000Z",
-   "url": "/matches/swansea-city-vs-queens-park-rangers/3d6h1w#5837038",
-   "home": "Swansea",
-   "away": "QPR",
-   "league": "Championship"
-  },
-  "5795594": {
-   "done": true,
-   "kickoff": "2026-12-29T19:30:00.000Z",
-   "url": "/matches/tottenham-hotspur-vs-brighton-hove-albion/2x42vj#5795594",
-   "home": "Tottenham",
-   "away": "Brighton",
-   "league": "Premier League"
-  },
-  "5837033": {
-   "done": true,
-   "kickoff": "2026-12-29T19:45:00.000Z",
-   "url": "/matches/sheffield-united-vs-derby-county/2xizwz#5837033",
-   "home": "Derby",
-   "away": "Sheff Utd",
-   "league": "Championship"
-  },
   "5795585": {
    "done": true,
    "kickoff": "2026-12-30T20:15:00.000Z",
@@ -1433,6 +1361,14 @@
    "home": "Parma",
    "away": "Napoli",
    "league": "Serie A"
+  },
+  "6919350": {
+   "done": false,
+   "kickoff": "2027-01-05T11:00:00.000Z",
+   "url": "/matches/hoffenheim-vs-bodoglimt/2abfkk#6919350",
+   "home": "Hoffenheim",
+   "away": "Bodø/Glimt",
+   "league": "Club Friendlies"
   }
  },
  "stats": {
@@ -1480,7 +1416,7 @@
    "total": 0,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 14,
+   "matches": 15,
    "goals": 0,
    "xg": "0.30"
   },
@@ -1496,7 +1432,7 @@
    "total": 0,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 24,
+   "matches": 25,
    "goals": null,
    "xg": null
   },
@@ -1551,9 +1487,9 @@
    "total": 0,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 10,
+   "matches": 11,
    "goals": 0,
-   "xg": "0.35"
+   "xg": "0.45"
   },
   "1186615": {
    "total": 0,
@@ -1567,7 +1503,7 @@
    "total": 0,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 20,
+   "matches": 21,
    "goals": null,
    "xg": null
   },
@@ -1575,9 +1511,9 @@
    "total": 3,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 15,
+   "matches": 16,
    "goals": 2,
-   "xg": "2.70"
+   "xg": "2.72"
   },
   "1051407": {
    "total": 0,
@@ -2911,7 +2847,7 @@
    "total": 1,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 3,
+   "matches": 4,
    "goals": 1,
    "xg": "0.29"
   },
@@ -2957,9 +2893,9 @@
   },
   "1184745": {
    "total": 0,
-   "league": "Ekstraklasa",
-   "season": "2026/2027",
-   "matches": 7,
+   "league": "Championship",
+   "season": "2025/2026",
+   "matches": 25,
    "goals": 0,
    "xg": "0.31"
   },
@@ -3383,9 +3319,9 @@
    "total": 1,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 24,
+   "matches": 25,
    "goals": 1,
-   "xg": "1.93"
+   "xg": "2.32"
   }
  }
 }
